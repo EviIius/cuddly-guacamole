@@ -1,0 +1,3056 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-31",
+  "systems": [
+    {
+      "id": "powerspec-g915-5090",
+      "name": "PowerSpec G915 Gaming PC",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Full Tower",
+      "year": 2026,
+      "badge": "Flagship 4K Desktop",
+      "specs": {
+        "cpu_key": "AMD Ryzen 9 9900X3D",
+        "gpu_key": "RTX 5090 (Desktop)",
+        "ram_gb": 64,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 2000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "360mm AIO Liquid",
+        "psu_w": 1000,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 7 · BT 5.4",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 3
+      },
+      "pros": [
+        "Full desktop RTX 5090 32GB GDDR7 + 12-core Ryzen 9 9900X3D",
+        "64GB DDR5-6000 and standard ATX parts for effortless upgrades",
+        "$500 off MSRP at Micro Center"
+      ],
+      "cons": [
+        "Micro Center in-store pickup focus; very high power draw under load"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "058529",
+          "url": "https://www.microcenter.com/product/712924/powerspec-g915-gaming-pc",
+          "note": "Micro Center PowerSpec exclusive"
+        }
+      ]
+    },
+    {
+      "id": "powerspec-g765-5080",
+      "name": "PowerSpec G765 Gaming PC",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "badge": "Best RTX 5080 Value",
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 9800X3D",
+        "gpu_key": "RTX 5080 (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 2000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "360mm AIO Liquid",
+        "psu_w": 850,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 3
+      },
+      "pros": [
+        "Top gaming CPU (Ryzen 7 9800X3D) paired with desktop RTX 5080 16GB",
+        "32GB DDR5-6000 + 2TB NVMe SSD with zero proprietary bottlenecks",
+        "Strong $600 sale discount off $3,799.99 original price"
+      ],
+      "cons": [
+        "Stock varies by Micro Center store location"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "041178",
+          "url": "https://www.microcenter.com/product/711400/powerspec-g765-gaming-pc",
+          "note": "Standard off-the-shelf components"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-legion-t7i-5080",
+      "name": "Lenovo Legion Tower 7i Gen 10 (RTX 5080)",
+      "brand": "Lenovo",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Full Tower",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Intel Core Ultra 9 285K",
+        "gpu_key": "RTX 5080 (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-5600",
+        "storage_gb": 2000,
+        "storage_type": "2x1TB NVMe Gen4 SSD",
+        "cooling": "360mm AIO Liquid (250W)",
+        "psu_w": 850,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 3
+      },
+      "pros": [
+        "24-core Core Ultra 9 285K excels at both heavy creative renders and 4K gaming",
+        "Ships free nationwide directly from Lenovo with 22% ($1,153) instant savings",
+        "Toolless glass chassis with 360mm liquid cooler and 1-Yr Legion Ultimate Support"
+      ],
+      "cons": [
+        "More expensive than Micro Center's PowerSpec G765"
+      ],
+      "offers": [
+        {
+          "retailer": "lenovo",
+          "sku": "90Y6003WUS",
+          "url": "https://www.lenovo.com/us/en/p/desktops/legion-desktops/legion-t-series-towers/legion-tower-7i-gen-10/90y6003wus",
+          "note": "Free shipping nationwide · 22% off Est Value"
+        }
+      ]
+    },
+    {
+      "id": "powerspec-g763-5070ti",
+      "name": "PowerSpec G763 Gaming PC",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "badge": "1440p/4K Sweet Spot",
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 9800X3D",
+        "gpu_key": "RTX 5070 Ti (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 2000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "AIO Liquid",
+        "psu_w": 850,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Unbeatable price for Ryzen 7 9800X3D + 16GB RTX 5070 Ti + 32GB DDR5 + 2TB SSD",
+        "Outperforms $3,500+ RTX 5080 gaming laptops while staying whisper-quiet",
+        "Standard ATX components throughout"
+      ],
+      "cons": [
+        "Micro Center pickup availability varies regionally"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "032060",
+          "url": "https://www.microcenter.com/product/710642/powerspec-g763-gaming-pc",
+          "note": "Micro Center in-house build"
+        }
+      ]
+    },
+    {
+      "id": "powerspec-g767-5070ti",
+      "name": "PowerSpec G767 Gaming PC",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 9800X3D",
+        "gpu_key": "RTX 5070 Ti (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 2000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "360mm AIO Liquid",
+        "psu_w": 850,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 7 · BT 5.4",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 3
+      },
+      "pros": [
+        "Ryzen 7 9800X3D + RTX 5070 Ti 16GB with upgraded Wi-Fi 7 motherboard",
+        "$600 off original $3,499.99 list price"
+      ],
+      "cons": [
+        "G763 delivers similar core specs for less when in stock"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "066027",
+          "url": "https://www.microcenter.com/product/713597/powerspec-g767-gaming-pc",
+          "note": "$600 off original price"
+        }
+      ]
+    },
+    {
+      "id": "powerspec-g459-5070ti",
+      "name": "PowerSpec G459 Gaming PC",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Intel Core Ultra 7 270K Plus",
+        "gpu_key": "RTX 5070 Ti (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 2000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "AIO Liquid",
+        "psu_w": 850,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 7 · BT 5.4",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 3
+      },
+      "pros": [
+        "24-core Core Ultra 7 270K Plus + 16GB RTX 5070 Ti for hybrid gaming & video editing",
+        "32GB DDR5-6000 + 2TB NVMe SSD"
+      ],
+      "cons": [
+        "Slightly slower in pure 1080p gaming than 9800X3D"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "711512",
+          "url": "https://www.microcenter.com/product/711512/powerspec-g459-gaming-pc",
+          "note": "24-core Intel Arrow Lake refresh"
+        }
+      ]
+    },
+    {
+      "id": "hoengager-9800x3d-9070xt",
+      "name": "Hoengager RX 9070 XT Liquid-Cooled Gaming PC",
+      "brand": "Hoengager",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "badge": "Best AMD GPU Desktop",
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 9800X3D",
+        "gpu_key": "RX 9070 XT (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 3000,
+        "storage_type": "1TB PCIe NVMe + 2TB SATA SSD",
+        "cooling": "360mm AIO Liquid",
+        "psu_w": 850,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi · BT",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "All-AMD powerhouse: Ryzen 7 9800X3D + 16GB Radeon RX 9070 XT",
+        "Massive 3TB total SSD capacity right out of the box",
+        "360mm AIO liquid cooler and 850W 80+ Gold PSU"
+      ],
+      "cons": [
+        "Secondary 2TB drive is SATA rather than NVMe; Wi-Fi 5 adapter"
+      ],
+      "offers": [
+        {
+          "retailer": "newegg",
+          "sku": "3D5-003E-00X27",
+          "url": "https://www.newegg.com/p/3D5-003E-00X27",
+          "note": "Ships via Newegg · 3TB total SSD"
+        }
+      ]
+    },
+    {
+      "id": "asus-rog-g700-5070ti",
+      "name": "ASUS ROG G700 Gaming Desktop (RTX 5070 Ti)",
+      "brand": "ASUS",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Full Tower (58L)",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 9800X3D",
+        "gpu_key": "RTX 5070 Ti (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-5600",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Liquid CPU Cooler + 4x 120mm Fans",
+        "psu_w": 850,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · 1GbE",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 3
+      },
+      "pros": [
+        "Spacious 58L ROG chassis with ASUS PRIME RTX 5070 Ti 16GB & Ryzen 7 9800X3D",
+        "850W 80+ Gold PSU and quad-fan airflow with liquid CPU cooling",
+        "In stock nationwide via Abt Electronics (free shipping)"
+      ],
+      "cons": [
+        "1TB base SSD at $3,299.99 is small for the price tier"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "GM700TZ-PS776TI",
+          "url": "https://www.abt.com/ASUS-ROG-G700-Gaming-Desktop-AMD-Ryzen-7-9800X3D-32GB-RAM-1TB-SSD-NVIDIA-GeForce-RTX-5070TI-PRIME-16GB-in-Black-GM700TZPS776TI/p/249469.html",
+          "note": "Authorized ASUS dealer · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-legion-t5a-5070ti",
+      "name": "Lenovo Legion Tower 5 Gen 10 30L (AMD, RTX 5070 Ti)",
+      "brand": "Lenovo",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Compact Mid Tower (30L)",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 7800X3D",
+        "gpu_key": "RTX 5070 Ti (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-5600",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "150W Air Cooling (ARGB)",
+        "psu_w": 850,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Compact 30L footprint packing Ryzen 7 7800X3D + 16GB RTX 5070 Ti",
+        "850W PSU leaves headroom for future upgrades"
+      ],
+      "cons": [
+        "Pricier than PowerSpec/CyberPowerPC equivalents; air-cooled 1TB base config"
+      ],
+      "offers": [
+        {
+          "retailer": "lenovo",
+          "sku": "90YJ001LUS",
+          "url": "https://www.lenovo.com/us/en/p/desktops/legion-desktops/legion-t-series-towers/lenovo-legion-tower-5a-gen-10-30l-amd/90yj001lus",
+          "note": "Ships free directly from Lenovo"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-legion-t5i-5070ti",
+      "name": "Lenovo Legion Tower 5i Gen 10 30L (Intel, RTX 5070 Ti)",
+      "brand": "Lenovo",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Compact Mid Tower (30L)",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Intel Core Ultra 9 275HX",
+        "gpu_key": "RTX 5070 Ti (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-5600 SODIMM",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "240mm AIO Liquid (200W)",
+        "psu_w": 850,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "24-core Core Ultra 9 275HX + 240mm liquid cooler + RTX 5070 Ti in a 30L tower",
+        "Lower power draw and heat output than desktop K-series chips"
+      ],
+      "cons": [
+        "Currently out of stock / Notify Me; uses laptop-style SODIMM RAM"
+      ],
+      "offers": [
+        {
+          "retailer": "lenovo",
+          "sku": "90YE000WUS",
+          "url": "https://www.lenovo.com/us/en/p/desktops/legion-desktops/legion-t-series-towers/legion-tower-5i-gen-10-(30l-intel)-laptop-processor/90ye000wus",
+          "note": "Check restock status on Lenovo.com"
+        }
+      ]
+    },
+    {
+      "id": "cyberpowerpc-9800x3d-5070",
+      "name": "CyberPowerPC Gamer Supreme (9800X3D + RTX 5070)",
+      "brand": "CyberPowerPC",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 9800X3D",
+        "gpu_key": "RTX 5070 (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5",
+        "storage_gb": 2000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "240mm AIO Liquid",
+        "psu_w": 850,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Top-rated (4.7★ across 300+ reviews) Best Buy nationwide availability",
+        "Ryzen 7 9800X3D + 32GB DDR5 + 2TB SSD ready for 1440p high-FPS gaming"
+      ],
+      "cons": [
+        "At $2,649.99, RTX 5070 Ti builds at Micro Center cost less if you live near one"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "6637828",
+          "url": "https://www.bestbuy.com/product/cyberpowerpc-gaming-desktop-amd-ryzen-7-9800x3d-nvidia-geforce-rtx-5070-12gb-32gb-ddr5-2tb-pcie-4-0-ssd-black/J3L7GQWSS8/sku/6637828",
+          "note": "Sold & shipped by Best Buy"
+        }
+      ]
+    },
+    {
+      "id": "powerspec-g536-5070",
+      "name": "PowerSpec G536 Gaming PC",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "badge": "Best Mid-Range Desktop",
+      "specs": {
+        "cpu_key": "AMD Ryzen 5 7500X3D",
+        "gpu_key": "RTX 5070 (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Tower Air Cooler",
+        "psu_w": 750,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Under $1,900 with 3D V-Cache Ryzen 5 7500X3D, RTX 5070 12GB, and 32GB DDR5-6000",
+        "AM5 motherboard makes future CPU upgrades trivial"
+      ],
+      "cons": [
+        "6-core CPU trails 8-core/20-core chips in heavy multi-threaded rendering"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "041137",
+          "url": "https://www.microcenter.com/product/711397/powerspec-g536-gaming-pc",
+          "note": "Save $100 vs $1,999.99 list"
+        }
+      ]
+    },
+    {
+      "id": "powerspec-g461-5070",
+      "name": "PowerSpec G461 Gaming PC",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Intel Core Ultra 7 265KF",
+        "gpu_key": "RTX 5070 (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "AIO Liquid",
+        "psu_w": 750,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 3
+      },
+      "pros": [
+        "20-core Core Ultra 7 265KF + 32GB DDR5-6000 + RTX 5070 12GB",
+        "$600 off original $2,699.99 price — balanced for both productivity and 1440p gaming"
+      ],
+      "cons": [
+        "1TB SSD fills fast with modern AAA games"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "108407",
+          "url": "https://www.microcenter.com/product/717625/powerspec-g461-gaming-pc",
+          "note": "Save $600 off $2,699.99 MSRP"
+        }
+      ]
+    },
+    {
+      "id": "powerspec-g534-5070",
+      "name": "PowerSpec G534 Gaming PC",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen 5 7600X3D",
+        "gpu_key": "RTX 5070 (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Tower Air Cooler",
+        "psu_w": 750,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Micro Center-exclusive Ryzen 5 7600X3D punches far above its core count in games",
+        "32GB DDR5-6000 + RTX 5070 12GB, $300 off"
+      ],
+      "cons": [
+        "G536 is $200 cheaper with very similar gaming frame rates"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "009910",
+          "url": "https://www.microcenter.com/product/709079/powerspec-g534-gaming-pc",
+          "note": "Save $300 off $2,399.99"
+        }
+      ]
+    },
+    {
+      "id": "cyberpowerpc-265f-5070",
+      "name": "CyberPowerPC Gaming Desktop (Core Ultra 7 265F + RTX 5070)",
+      "brand": "CyberPowerPC",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Intel Core Ultra 7 265F",
+        "gpu_key": "RTX 5070 (Desktop)",
+        "ram_gb": 16,
+        "ram_type": "DDR5",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Air Cooler",
+        "psu_w": 750,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Strong 20-core Intel Core Ultra 7 265F + desktop RTX 5070 12GB",
+        "Widely stocked at Best Buy with 4.7★ customer score and $120 discount"
+      ],
+      "cons": [
+        "16GB base RAM (easy to expand to 32GB via open DDR5 slots)"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "6668825",
+          "url": "https://www.bestbuy.com/product/cyberpowerpc-gaming-desktop-intel-core-ultra-7-265f-2025-nvidia-geforce-rtx-5070-12gb-16gb-ddr5-memory-1tb-ssd-storage-black/J3L7GQWRKP/sku/6668825",
+          "note": "Save $120 · Sold by Best Buy"
+        }
+      ]
+    },
+    {
+      "id": "asus-tuf-tm700-5070",
+      "name": "ASUS TUF Gaming TM700 Desktop (RTX 5070)",
+      "brand": "ASUS",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 8700F",
+        "gpu_key": "RTX 5070 (Desktop)",
+        "ram_gb": 16,
+        "ram_type": "DDR5",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Quad-Fan Air Cooling",
+        "psu_w": 750,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "ASUS PRIME RTX 5070 12GB on a standard AMD B650 AM5 motherboard",
+        "Ships free nationwide from Abt with RGB keyboard & mouse included"
+      ],
+      "cons": [
+        "16GB RAM at $2,199.99; Ryzen 7 8700F has half the L3 cache of X3D chips"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "TM700TZ-NH776",
+          "url": "https://www.abt.com/ASUS-TUF-Gaming-TM700-Gaming-Desktop-AMD-Ryzen-7-8700F-16GB-RAM-1TB-NVMe-SSD-NVIDIA-GeForce-RTX-5070-PRIME-12GB-in-Solar-Eclipse-Gray-TM700TZNH776/p/248735.html",
+          "note": "In stock · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "powerspec-g741-5060ti",
+      "name": "PowerSpec G741 Gaming PC (RTX 5060 Ti 16GB)",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "badge": "Best 16GB VRAM Value",
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 7700X",
+        "gpu_key": "RTX 5060 Ti 16GB (Desktop)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Tower Air Cooler",
+        "psu_w": 750,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "16GB VRAM RTX 5060 Ti avoids 8GB texture bottlenecks and handles local AI models",
+        "MSI Pro B850M-VC EVO WiFi 6E motherboard + 32GB DDR5-6000 + Ryzen 7 7700X",
+        "Huge $700 discount off $2,499.99 original price"
+      ],
+      "cons": [
+        "Only $100 less than the faster RTX 5070 G536 (though with 4GB more VRAM)"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "093534",
+          "url": "https://www.microcenter.com/product/716005/powerspec-g741-gaming-pc",
+          "note": "Save $700 off $2,499.99"
+        }
+      ]
+    },
+    {
+      "id": "powerspec-g538-5060",
+      "name": "PowerSpec G538 Gaming PC",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "badge": "Best Under $1,400 Gaming PC",
+      "specs": {
+        "cpu_key": "AMD Ryzen 5 7500X3D",
+        "gpu_key": "RTX 5060 (Desktop)",
+        "ram_gb": 16,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Tower Air Cooler",
+        "psu_w": 650,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "3D V-Cache AM5 gaming CPU + RTX 5060 + DDR5-6000 at $1,399.99 ($300 off)",
+        "Easy future GPU and RAM upgrade path"
+      ],
+      "cons": [
+        "8GB GPU VRAM and 16GB system RAM"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "071936",
+          "url": "https://www.microcenter.com/product/714195/powerspec-g538-gaming-pc",
+          "note": "Save $300 off $1,699.99"
+        }
+      ]
+    },
+    {
+      "id": "msi-codex-z2-5060",
+      "name": "MSI Codex Z2 Gaming Desktop (RTX 5060, 2TB)",
+      "brand": "MSI",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 8700F",
+        "gpu_key": "RTX 5060 (Desktop)",
+        "ram_gb": 16,
+        "ram_type": "DDR5",
+        "storage_gb": 2000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Frozr AI Air Cooling",
+        "psu_w": 650,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Generous 2TB NVMe Gen4 SSD and Wi-Fi 6E built in",
+        "In stock nationwide via Abt Electronics with standard MSI components"
+      ],
+      "cons": [
+        "16GB RAM and 8GB RTX 5060 at $1,699"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "CODZ2A8NVL484",
+          "url": "https://www.abt.com/MSI-Codex-Z2-Gaming-Desktop-Computer-AMD-Ryzen-7-8700F-16GB-RAM-2TB-SSD-NVIDIA-GeForce-RTX-5060-CODZ2A8NVL484/p/254183.html",
+          "note": "2TB NVMe · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "cyberpowerpc-225f-5060",
+      "name": "CyberPowerPC Gaming Desktop (Core Ultra 5 225F + RTX 5060)",
+      "brand": "CyberPowerPC",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Intel Core Ultra 5 225F",
+        "gpu_key": "RTX 5060 (Desktop)",
+        "ram_gb": 16,
+        "ram_type": "DDR5",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Air Cooler",
+        "psu_w": 650,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "High 4.8★ user rating at Best Buy with modern Arrow Lake Core Ultra 5 225F",
+        "Clean gray chassis, DDR5 RAM, and 1TB NVMe SSD"
+      ],
+      "cons": [
+        "16GB RAM and 8GB RTX 5060; wait for sales below $1,450"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "6668827",
+          "url": "https://www.bestbuy.com/product/cyberpowerpc-gaming-desktop-intel-core-ultra-5-225f-2025-nvidia-geforce-rtx-5060-8gb-16gb-ddr5-memory-1tb-ssd-storage-gray/J3L7GQWRHT/sku/6668827",
+          "note": "4.8★ · Sold by Best Buy"
+        }
+      ]
+    },
+    {
+      "id": "cyberpowerpc-8700f-5060",
+      "name": "CyberPowerPC Gaming Desktop (Ryzen 7 8700F + RTX 5060)",
+      "brand": "CyberPowerPC",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 8700F",
+        "gpu_key": "RTX 5060 (Desktop)",
+        "ram_gb": 16,
+        "ram_type": "DDR5",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Air Cooler",
+        "psu_w": 650,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "8-core Ryzen 7 8700F on AM5 platform + RTX 5060 + 1TB SSD",
+        "4.7★ across 190+ Best Buy buyer reviews"
+      ],
+      "cons": [
+        "8GB GPU VRAM and 16GB base DDR5"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "6668826",
+          "url": "https://www.bestbuy.com/product/cyberpowerpc-gaming-desktop-amd-ryzen-7-8700f-2024-nvidia-geforce-rtx-5060-8gb-16gb-ddr5-memory-1tb-ssd-storage-black/J3L7GQWRK2/sku/6668826",
+          "note": "Sold & shipped by Best Buy"
+        }
+      ]
+    },
+    {
+      "id": "ibuypower-trace-225f-5060",
+      "name": "iBUYPOWER Trace Gaming Desktop (Core Ultra 5 225F + RTX 5060)",
+      "brand": "iBUYPOWER",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Intel Core Ultra 5 225F",
+        "gpu_key": "RTX 5060 (Desktop)",
+        "ram_gb": 16,
+        "ram_type": "DDR5",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Air Cooler",
+        "psu_w": 650,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "$130 cheaper than Best Buy's matching CyberPowerPC with the same CPU & GPU",
+        "Clean Trace tempered-glass chassis with standard upgradeable parts"
+      ],
+      "cons": [
+        "16GB RAM and 8GB RTX 5060"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "J3R75JYS7C",
+          "url": "https://www.bestbuy.com/product/ibuypower-trace-gaming-desktop-pc-intel-core-ultra-5-225f-2025-nvidia-geforce-rtx-5060-8gb-16gb-ddr5-1tb-ssd-storage-black/J3R75JYS7C",
+          "note": "Sold & shipped by Best Buy"
+        }
+      ]
+    },
+    {
+      "id": "cyberpowerpc-gma7300wstv2-5060",
+      "name": "CyberPowerPC Gamer Master (Ryzen 5 8400F + RTX 5060)",
+      "brand": "CyberPowerPC",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "badge": "Budget RTX 5060 Value",
+      "specs": {
+        "cpu_key": "AMD Ryzen 5 8400F",
+        "gpu_key": "RTX 5060 (Desktop)",
+        "ram_gb": 16,
+        "ram_type": "DDR5",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Air Cooler",
+        "psu_w": 600,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Lowest price for a DDR5 + 1TB NVMe + Desktop RTX 5060 prebuilt ($1,099)",
+        "600W 80+ Gold PSU and AM5 motherboard allow easy future upgrades"
+      ],
+      "cons": [
+        "Frequently sells out quickly at Walmart; entry 6-core Ryzen 5 8400F"
+      ],
+      "offers": [
+        {
+          "retailer": "walmart",
+          "sku": "19144251714",
+          "url": "https://www.walmart.com/ip/CyberPowerPC-Gamer-Master-Gaming-Desktop-AMD-Ryzen-5-8400F-NVIDIA-GeForce-RTX-5060-8GB-16GB-DDR5-1TB-SSD-Black-GMA7300WSTV2/19144251714",
+          "note": "Model GMA7300WSTV2 · Watch for Walmart restocks"
+        }
+      ]
+    },
+    {
+      "id": "asus-tuf-t500-5050",
+      "name": "ASUS TUF T500 Gaming Desktop (RTX 5050)",
+      "brand": "ASUS",
+      "device_type": "desktop",
+      "category": "gaming_tower",
+      "form_factor": "Compact Tower",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Intel Core i5-13420H",
+        "gpu_key": "RTX 5050 (Desktop)",
+        "ram_gb": 16,
+        "ram_type": "DDR5-5200",
+        "storage_gb": 512,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Compact Air",
+        "psu_w": 500,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 6 · GbE",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "In-stock $1,099.99 entry gaming desktop with Windows 11 Pro and DLSS 4 RTX 5050",
+        "Includes gaming mouse & keyboard; compact quiet footprint"
+      ],
+      "cons": [
+        "Uses a mobile-class i5-13420H CPU and 512GB base SSD"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "T500MV-DB553",
+          "url": "https://www.abt.com/ASUS-TUF-T500-Gaming-Desktop-Intel-Core-i5-13420H-16GB-RAM-512GB-SSD-NVIDIA-GeForce-RTX-5050-8GB-in-Black-T500MVDB553/p/248140.html",
+          "note": "In stock · Windows 11 Pro"
+        }
+      ]
+    },
+    {
+      "id": "mac-studio-m5ultra-96-1tb",
+      "name": "Apple Mac Studio (M5 Ultra, 96GB / 1TB)",
+      "brand": "Apple",
+      "device_type": "desktop",
+      "category": "workstation",
+      "form_factor": "Compact Workstation",
+      "year": 2026,
+      "badge": "Ultimate Local AI & Studio",
+      "specs": {
+        "cpu_key": "Apple M5 Ultra (30-core)",
+        "gpu_key": "Apple M5 Ultra (64-core)",
+        "ram_gb": 96,
+        "ram_type": "Unified (1.2TB/s)",
+        "storage_gb": 1000,
+        "storage_type": "Apple NVMe SSD",
+        "cooling": "Whisper-Quiet Thermal Core",
+        "psu_w": 480,
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 10GbE · 6x TB5",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "30-core CPU + 64-core GPU + 96GB unified memory at 1.2TB/s runs massive local LLMs",
+        "Six Thunderbolt 5 ports, 10Gb Ethernet, SDXC UHS-II, supports 8 displays"
+      ],
+      "cons": [
+        "Pre-order / call for availability; zero internal RAM/GPU upgrades"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "MHL74LL/A",
+          "url": "https://www.abt.com/Apple-Mac-Studio-Desktop-Apple-M5-Ultra-96GB-Unified-Memory-1TB-SSD-in-Silver-MHL74LLA/p/248217.html",
+          "note": "Authorized Apple Dealer · Pre-Order"
+        }
+      ]
+    },
+    {
+      "id": "mac-studio-m5max-36-512",
+      "name": "Apple Mac Studio (M5 Max, 36GB / 512GB)",
+      "brand": "Apple",
+      "device_type": "desktop",
+      "category": "workstation",
+      "form_factor": "Compact Workstation",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Apple M5 Max (18-core)",
+        "gpu_key": "Apple M5 Max (32-core)",
+        "ram_gb": 36,
+        "ram_type": "Unified Memory",
+        "storage_gb": 512,
+        "storage_type": "Apple NVMe SSD",
+        "cooling": "Whisper-Quiet Thermal Core",
+        "psu_w": 480,
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 10GbE · 4x TB5",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "18-core M5 Max CPU + 32-core GPU + 4x Thunderbolt 5 + 10GbE in a 6 lb aluminum cube",
+        "In stock with Wi-Fi 7, SDXC card slot, and 5-display support"
+      ],
+      "cons": [
+        "512GB base SSD fills fast for 8K video projects (plan for fast TB5 external storage)"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "MHL64LL/A",
+          "url": "https://www.abt.com/Apple-Mac-Studio-Desktop-M5-Max-36GB-Unified-Memory-512GB-SSD-in-Silver-MHL64LLA/p/248218.html",
+          "note": "In stock · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "mac-studio-m4max-36-512",
+      "name": "Apple Mac Studio (M4 Max, 36GB / 512GB)",
+      "brand": "Apple",
+      "device_type": "desktop",
+      "category": "workstation",
+      "form_factor": "Compact Workstation",
+      "year": 2025,
+      "badge": "Best Creator Desktop Deal",
+      "specs": {
+        "cpu_key": "Apple M4 Max (14-core)",
+        "gpu_key": "Apple M4 Max (32-core)",
+        "ram_gb": 36,
+        "ram_type": "Unified Memory",
+        "storage_gb": 512,
+        "storage_type": "Apple NVMe SSD",
+        "cooling": "Whisper-Quiet Thermal Core",
+        "psu_w": 480,
+        "os": "macOS",
+        "wifi": "Wi-Fi 6E · 10GbE · 4x TB5",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "$600 off (24% discount!) at B&H Photo — $1,899 for M4 Max 32-core GPU + 36GB RAM",
+        "4x Thunderbolt 5, HDMI 2.1, 10GbE, front SDXC slot"
+      ],
+      "cons": [
+        "Previous-gen M4 Max (still blazing fast) and 512GB internal SSD"
+      ],
+      "offers": [
+        {
+          "retailer": "bhphoto",
+          "sku": "MU963LL/A",
+          "url": "https://www.bhphotovideo.com/c/product/1884036-REG/apple_mu963ll_a_mac_studio_with_m4.html",
+          "note": "Save $600 (24% off $2,499) · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-thinkstation-p3-tiny-g2",
+      "name": "Lenovo ThinkStation P3 Tiny Gen 2 Workstation",
+      "brand": "Lenovo",
+      "device_type": "desktop",
+      "category": "workstation",
+      "form_factor": "Tiny Workstation (1L)",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Intel Core Ultra 7 265",
+        "gpu_key": "RTX A1000 (Workstation)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-5600 SODIMM",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen5 TLC Opal SSD",
+        "cooling": "Active Workstation Blower",
+        "psu_w": 300,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 7 BE200 · GbE · vPro",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "37% off ($1,440 savings!) on an ISV-certified 1-liter CAD/engineering workstation",
+        "Intel Core Ultra 7 265 vPro + NVIDIA RTX A1000 8GB + PCIe Gen5 SSD + Wi-Fi 7"
+      ],
+      "cons": [
+        "RTX A1000 is tuned for CAD/multi-monitor work, not AAA gaming"
+      ],
+      "offers": [
+        {
+          "retailer": "lenovo",
+          "sku": "30K6000XUS",
+          "url": "https://www.lenovo.com/us/en/p/workstations/thinkstation-p-series/lenovo-thinkstation-p3-tiny-gen-2-intel/30k6000xus",
+          "note": "Save $1,440 (37% off) · 1-Yr On-Site Warranty"
+        }
+      ]
+    },
+    {
+      "id": "powerspec-b766-pro",
+      "name": "PowerSpec B766 Pro Desktop (GPU-Ready Z890 Tower)",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "workstation",
+      "form_factor": "Mid Tower",
+      "year": 2026,
+      "badge": "Best DIY-Upgrade Base",
+      "specs": {
+        "cpu_key": "Intel Core Ultra 7 270K Plus",
+        "gpu_key": "Intel Graphics",
+        "ram_gb": 32,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "240mm AIO Liquid",
+        "psu_w": 750,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 7 · BT 5.4 · GbE",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 3
+      },
+      "pros": [
+        "24-core Core Ultra 7 270K Plus + ASRock Z890 + 32GB DDR5-6000 + 240mm AIO + Win 11 Pro for $1,299.99",
+        "Drop in any discrete GPU later for a killer custom workstation or gaming rig"
+      ],
+      "cons": [
+        "No dedicated GPU installed out of the box; regional Micro Center availability"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "041145",
+          "url": "https://www.microcenter.com/product/711398/powerspec-b766-desktop-computer",
+          "note": "Save $400 off $1,699.99 · Win 11 Pro"
+        }
+      ]
+    },
+    {
+      "id": "mac-mini-m6-16-256",
+      "name": "Apple Mac mini (M6, 16GB / 256GB)",
+      "brand": "Apple",
+      "device_type": "desktop",
+      "category": "mini_pc",
+      "form_factor": "Mini PC (5x5\")",
+      "year": 2026,
+      "badge": "Best Compact Desktop",
+      "specs": {
+        "cpu_key": "Apple M6 (12-core)",
+        "gpu_key": "Apple M6 (12-core)",
+        "ram_gb": 16,
+        "ram_type": "Unified Memory",
+        "storage_gb": 256,
+        "storage_type": "Apple NVMe SSD",
+        "cooling": "Silent Active Fan",
+        "psu_w": 155,
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 2.5GbE · 3x TB4",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "Brand-new 2nm 12-core Apple M6 desktop for $699.99 at Micro Center ($200 off MSRP)",
+        "Wi-Fi 7, 2.5Gb Ethernet, 3x Thunderbolt 4, front USB-C, drives 3 displays"
+      ],
+      "cons": [
+        "256GB base SSD fills quickly without external USB4/Thunderbolt storage"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "087015",
+          "url": "https://www.microcenter.com/product/715409/apple-mac-mini-mhqk4ll-a-(mid-2026)-desktop-computer",
+          "note": "Save $200 off $899.99 MSRP"
+        },
+        {
+          "retailer": "abt",
+          "sku": "MHQK4LL/A",
+          "url": "https://www.abt.com/Apple-Mac-mini-Compact-Desktop-M6-16GB-Unified-Memory-256GB-SSD-in-Silver-MHQK4LLA/p/248219.html",
+          "note": "In stock nationwide · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "mac-mini-m6-16-512",
+      "name": "Apple Mac mini (M6, 16GB / 512GB)",
+      "brand": "Apple",
+      "device_type": "desktop",
+      "category": "mini_pc",
+      "form_factor": "Mini PC (5x5\")",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Apple M6 (12-core)",
+        "gpu_key": "Apple M6 (12-core)",
+        "ram_gb": 16,
+        "ram_type": "Unified Memory",
+        "storage_gb": 512,
+        "storage_type": "Apple NVMe SSD",
+        "cooling": "Silent Active Fan",
+        "psu_w": 155,
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 2.5GbE · 3x TB4",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "Doubles storage to 512GB while staying under $1,050 at Abt",
+        "Fastest single-core performance of any compact desktop"
+      ],
+      "cons": [
+        "Stepping up to 24GB RAM (MHQM4LL/A) is worthwhile for heavy multitasking"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "MHQL4LL/A",
+          "url": "https://www.abt.com/Apple-Mac-mini-Desktop-M6-16GB-Unified-Memory-512GB-SSD-in-Silver-MHQL4LLA/p/248220.html",
+          "note": "Save $55 vs $1,099 MSRP · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "mac-mini-m6-24-512",
+      "name": "Apple Mac mini (M6, 24GB / 512GB)",
+      "brand": "Apple",
+      "device_type": "desktop",
+      "category": "mini_pc",
+      "form_factor": "Mini PC (5x5\")",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Apple M6 (12-core)",
+        "gpu_key": "Apple M6 (12-core)",
+        "ram_gb": 24,
+        "ram_type": "Unified (170GB/s)",
+        "storage_gb": 512,
+        "storage_type": "Apple NVMe SSD",
+        "cooling": "Silent Active Fan",
+        "psu_w": 155,
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 2.5GbE · 3x TB4",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "Sweet-spot M6 Mac mini config: 24GB high-bandwidth unified RAM + 512GB SSD",
+        "Silent 1.5 lb chassis with Wi-Fi 7 and 2.5GbE"
+      ],
+      "cons": [
+        "Non-upgradeable memory and storage after purchase"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "MHQM4LL/A",
+          "url": "https://www.abt.com/Apple-Mac-mini-Desktop-M6-Chip-24GB-Unified-Memory-512GB-SSD-in-Silver-MHQM4LLA/p/248221.html",
+          "note": "Save $65 vs $1,299 MSRP"
+        }
+      ]
+    },
+    {
+      "id": "mac-mini-m5pro-24-512",
+      "name": "Apple Mac mini (M5 Pro, 24GB / 512GB)",
+      "brand": "Apple",
+      "device_type": "desktop",
+      "category": "mini_pc",
+      "form_factor": "Mini PC (5x5\")",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Apple M5 Pro (15-core)",
+        "gpu_key": "Apple M5 Pro (16-core)",
+        "ram_gb": 24,
+        "ram_type": "Unified Memory",
+        "storage_gb": 512,
+        "storage_type": "Apple NVMe SSD",
+        "cooling": "Silent Active Fan",
+        "psu_w": 155,
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 2.5GbE · 3x TB5",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "15-core M5 Pro + 16-core GPU + 3x Thunderbolt 5 (120Gb/s) in a tiny 5-inch square",
+        "Ideal compact developer and video editing powerhouse"
+      ],
+      "cons": [
+        "B&H's clearance M4 Max Mac Studio ($1,899) brings double the GPU cores for $285 more"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "MHQN4LL/A",
+          "url": "https://www.abt.com/Apple-Mac-mini-Desktop-M5-Pro-24GB-Unified-Memory-512GB-SSD-in-Silver-MHQN4LLA/p/248222.html",
+          "note": "Save $85 vs $1,699 MSRP"
+        }
+      ]
+    },
+    {
+      "id": "mac-mini-m4pro-48-512",
+      "name": "Apple Mac mini (M4 Pro, 48GB / 512GB)",
+      "brand": "Apple",
+      "device_type": "desktop",
+      "category": "mini_pc",
+      "form_factor": "Mini PC (5x5\")",
+      "year": 2024,
+      "specs": {
+        "cpu_key": "Apple M4 Pro (12-core)",
+        "gpu_key": "Apple M4 Pro (16-core)",
+        "ram_gb": 48,
+        "ram_type": "Unified Memory",
+        "storage_gb": 512,
+        "storage_type": "Apple NVMe SSD",
+        "cooling": "Silent Active Fan",
+        "psu_w": 155,
+        "os": "macOS",
+        "wifi": "Wi-Fi 6E · GbE · 3x TB5",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "Massive 48GB unified RAM in a 1.5 lb Mac mini with 3x Thunderbolt 5",
+        "$300 off at B&H Photo ($1,899)"
+      ],
+      "cons": [
+        "512GB internal SSD; Wi-Fi 6E instead of Wi-Fi 7"
+      ],
+      "offers": [
+        {
+          "retailer": "bhphoto",
+          "sku": "Z1JV00027",
+          "url": "https://www.bhphotovideo.com/c/product/1859285-REG/apple_z1jv_macmini14_mac_mini_m4_pro_12c.html",
+          "note": "Save $300 off $2,199 · 48GB RAM CTO"
+        }
+      ]
+    },
+    {
+      "id": "mac-mini-m4-16-256",
+      "name": "Apple Mac mini (M4, 16GB / 256GB)",
+      "brand": "Apple",
+      "device_type": "desktop",
+      "category": "mini_pc",
+      "form_factor": "Mini PC (5x5\")",
+      "year": 2024,
+      "badge": "Best Value Mac Desktop",
+      "specs": {
+        "cpu_key": "Apple M4 (10-core)",
+        "gpu_key": "Apple M4 (10-core)",
+        "ram_gb": 16,
+        "ram_type": "Unified Memory",
+        "storage_gb": 256,
+        "storage_type": "Apple NVMe SSD",
+        "cooling": "Silent Active Fan",
+        "psu_w": 155,
+        "os": "macOS",
+        "wifi": "Wi-Fi 6E · GbE · 3x TB4",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "$599.99 ($200 off) for a 10-core M4 Mac mini with 16GB unified RAM",
+        "Hard to beat for silent home office, coding, or media server duty"
+      ],
+      "cons": [
+        "256GB base storage requires external SSD or cloud storage for big libraries"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "776963",
+          "url": "https://www.microcenter.com/product/688173/apple-mac-mini-mu9d3ll-a-(late-2024)-desktop-computer",
+          "note": "Save $200 off $799.99"
+        }
+      ]
+    },
+    {
+      "id": "msi-cubi-nuc-ai-155h",
+      "name": "MSI Cubi NUC AI Mini Desktop (Core Ultra 7, 32GB / 1TB)",
+      "brand": "MSI",
+      "device_type": "desktop",
+      "category": "mini_pc",
+      "form_factor": "Ultra-Compact NUC (0.8L)",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Intel Core Ultra 7 155H",
+        "gpu_key": "Intel Arc (Integrated)",
+        "ram_gb": 32,
+        "ram_type": "DDR5 SODIMM",
+        "storage_gb": 1000,
+        "storage_type": "NVMe SSD",
+        "cooling": "Compact Active Fan",
+        "psu_w": 120,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 6E · Dual TB4 · Dual HDMI",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Palm-sized 1.19 lb Windows 11 Pro desktop with 32GB DDR5, 1TB SSD, and quad-display I/O",
+        "Dual Thunderbolt 4 + Dual HDMI 2.1 + VESA mountable"
+      ],
+      "cons": [
+        "Premium price ($1,479) vs Ryzen mini PCs with similar compute"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "CUBINUCAI010",
+          "url": "https://www.abt.com/MSI-Cubi-NUC-AI-Mini-Desktop-Intel-Core-Ultra-7-155H-32GB-RAM-1TB-SSD-in-Black-CUBINUCAI010/p/244817.html",
+          "note": "In stock · Windows 11 Pro"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-ideacentre-mini-x",
+      "name": "Lenovo IdeaCentre Mini x (Snapdragon X, 32GB / 512GB)",
+      "brand": "Lenovo",
+      "device_type": "desktop",
+      "category": "mini_pc",
+      "form_factor": "Mini PC (1L)",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Snapdragon X (8-core)",
+        "gpu_key": "Qualcomm Adreno X1",
+        "ram_gb": 32,
+        "ram_type": "LPDDR5X-8448",
+        "storage_gb": 512,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Quiet Internal Fan",
+        "psu_w": 150,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 7 · BT 5.4 · USB4 40Gbps",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Built-in 150W PSU (no power brick!), 32GB LPDDR5X, Wi-Fi 7, and 45-TOPS Copilot+ NPU",
+        "Near-silent everyday office desktop with USB4 40Gbps and HDMI 2.1"
+      ],
+      "cons": [
+        "Windows-on-ARM means check legacy printer/peripheral drivers; not for PC gaming"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "91B6001PUT",
+          "url": "https://www.abt.com/Lenovo-IdeaCentre-Mini-x-Desktop-Qualcomm-Snapdragon-X-X1-26-100-32GB-RAM-512GB-SSD-in-Luna-Gray-91B6001PUT/p/244385.html",
+          "note": "Internal PSU · Copilot+ PC"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-thinkcentre-neo-55q",
+      "name": "Lenovo ThinkCentre Neo 55q Gen 6 Tiny (AMD)",
+      "brand": "Lenovo",
+      "device_type": "desktop",
+      "category": "mini_pc",
+      "form_factor": "Tiny PC (1L)",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen 5 220",
+        "gpu_key": "AMD Radeon 740M",
+        "ram_gb": 8,
+        "ram_type": "DDR5-5600 SODIMM",
+        "storage_gb": 256,
+        "storage_type": "NVMe Gen4 TLC SSD",
+        "cooling": "Compact Active Fan",
+        "psu_w": 90,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 7 · BT 5.4 · GbE",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "34% off ($370 savings) on a commercial-grade 1L Tiny PC with Wi-Fi 7 & Win 11 Pro",
+        "Easy toolless access to upgrade RAM and SSD; includes keyboard, mouse, and stand"
+      ],
+      "cons": [
+        "Base config only includes 8GB RAM and 256GB SSD (worth adding a second stick)"
+      ],
+      "offers": [
+        {
+          "retailer": "lenovo",
+          "sku": "13GN0019US",
+          "url": "https://www.lenovo.com/us/en/p/desktops/thinkcentre/thinkcentre-neo-series/lenovo-thinkcentre-neo-55q-gen-6-amd-tiny-pc/13gn0019us",
+          "note": "Save $370 (34% off) · Win 11 Pro"
+        }
+      ]
+    },
+    {
+      "id": "bosgame-p6-neo-6800h",
+      "name": "BOSGAME P6 Neo Mini PC (Ryzen 7 6800H, 24GB / 512GB)",
+      "brand": "BOSGAME",
+      "device_type": "desktop",
+      "category": "mini_pc",
+      "form_factor": "Mini PC",
+      "year": 2026,
+      "badge": "Best Budget Mini PC",
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 6800H",
+        "gpu_key": "AMD Radeon 680M",
+        "ram_gb": 24,
+        "ram_type": "LPDDR5X",
+        "storage_gb": 512,
+        "storage_type": "NVMe Gen4 SSD",
+        "cooling": "Compact Active Fan",
+        "psu_w": 100,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 6E · Dual 2.5G LAN",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "24GB RAM, 8-core Ryzen 7 6800H, Radeon 680M iGPU, Dual 2.5G LAN, and Win 11 Pro for $519",
+        "Supports triple 4K displays — killer homelab or budget desktop box"
+      ],
+      "cons": [
+        "Soldered LPDDR5X RAM; smaller brand support vs Lenovo/Apple"
+      ],
+      "offers": [
+        {
+          "retailer": "newegg",
+          "sku": "2W1-003S-00008",
+          "url": "https://www.newegg.com/p/2W1-003S-00008",
+          "note": "Direct from BOSGAME via Newegg"
+        }
+      ]
+    },
+    {
+      "id": "bosgame-p2-lite-12600h",
+      "name": "BOSGAME P2 Lite Mini PC (Core i5-12600H)",
+      "brand": "BOSGAME",
+      "device_type": "desktop",
+      "category": "mini_pc",
+      "form_factor": "Mini PC",
+      "year": 2025,
+      "specs": {
+        "cpu_key": "Intel Core i5-12600H",
+        "gpu_key": "Intel Graphics",
+        "ram_gb": 16,
+        "ram_type": "DDR4 SODIMM",
+        "storage_gb": 512,
+        "storage_type": "NVMe SSD",
+        "cooling": "Compact Active Fan",
+        "psu_w": 90,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 6 · Dual LAN",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "12-core Intel i5-12600H with Quick Sync video transcoding for under $500",
+        "Upgradeable SODIMM RAM and dual M.2 slots"
+      ],
+      "cons": [
+        "Older 12th-Gen DDR4 platform"
+      ],
+      "offers": [
+        {
+          "retailer": "newegg",
+          "sku": "2SW-00AE-00041",
+          "url": "https://www.newegg.com/bosgame-barebone-systems-mini-pc/p/2SW-00AE-00041",
+          "note": "In stock via Newegg"
+        }
+      ]
+    },
+    {
+      "id": "bosgame-e5-5300u",
+      "name": "BOSGAME E5 Mini PC (Ryzen 3 5300U, 16GB / 512GB)",
+      "brand": "BOSGAME",
+      "device_type": "desktop",
+      "category": "mini_pc",
+      "form_factor": "Mini PC",
+      "year": 2025,
+      "specs": {
+        "cpu_key": "AMD Ryzen 3 5300U",
+        "gpu_key": "AMD Radeon 610M",
+        "ram_gb": 16,
+        "ram_type": "DDR4 SODIMM",
+        "storage_gb": 512,
+        "storage_type": "NVMe SSD",
+        "cooling": "Compact Active Fan",
+        "psu_w": 65,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 5 · Dual 2.5G LAN",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Only $329 (28% off) with 16GB RAM, 512GB SSD, Dual 2.5G LAN, and Windows 11 Pro",
+        "Great ultra-budget home office PC, router/firewall box, or light server"
+      ],
+      "cons": [
+        "Entry quad-core CPU — not suited for gaming or heavy video editing"
+      ],
+      "offers": [
+        {
+          "retailer": "newegg",
+          "sku": "1VK-02BG-00013",
+          "url": "https://www.newegg.com/bosgame-desktop-pc/p/1VK-02BG-00013",
+          "note": "Save $130 (28% off) via Newegg"
+        }
+      ]
+    },
+    {
+      "id": "apple-imac-24-m6-16-256",
+      "name": "Apple 24\" iMac (M6, 16GB / 256GB, 4.5K Retina)",
+      "brand": "Apple",
+      "device_type": "desktop",
+      "category": "all_in_one",
+      "form_factor": "24\" All-in-One",
+      "year": 2026,
+      "badge": "Best All-in-One Desktop",
+      "specs": {
+        "cpu_key": "Apple M6 (10-core)",
+        "gpu_key": "Apple M6 (10-core)",
+        "ram_gb": 16,
+        "ram_type": "Unified Memory",
+        "storage_gb": 256,
+        "storage_type": "Apple NVMe SSD",
+        "display": { "size": 24, "panel": "Retina 4.5K IPS", "res": "4480x2520", "hz": 60, "nits": 500, "touch": false },
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 2.5GbE · 2x TB4",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "Stunning 24\" 4.5K 500-nit Retina display, 12MP Center Stage webcam, and 6-speaker spatial audio",
+        "Apple M6 chip + Wi-Fi 7 + matching Magic Keyboard & Magic Mouse in one cord"
+      ],
+      "cons": [
+        "Base 256GB SSD and only 2 rear Thunderbolt ports on entry SKU"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "MH064LL/A",
+          "url": "https://www.abt.com/Apple-24-Inch-iMac-M6-10-Core-16GB-RAM-256GB-SSD-10-Core-GPU-Retina-4.5K-Desktop-Computer-in-Silver-MH064LLA/p/252921.html",
+          "note": "In stock · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "hp-omnistudio-27-qhd-322",
+      "name": "HP OmniStudio 27\" QHD 100Hz All-in-One (Core Ultra 5 322)",
+      "brand": "HP",
+      "device_type": "desktop",
+      "category": "all_in_one",
+      "form_factor": "27\" All-in-One",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Intel Core Ultra 5 322",
+        "gpu_key": "Intel Graphics",
+        "ram_gb": 16,
+        "ram_type": "DDR5-5600",
+        "storage_gb": 1000,
+        "storage_type": "NVMe SSD",
+        "display": { "size": 27, "panel": "QHD IPS Anti-Glare", "res": "2560x1440", "hz": 100, "nits": 350, "touch": false },
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 7 · BT 5.4 · GbE",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 1
+      },
+      "pros": [
+        "Crisp 27\" 1440p 100Hz anti-glare display, 1TB SSD, and Wi-Fi 7",
+        "46-TOPS Intel AI Boost NPU in a clean Cotton White single-cable setup"
+      ],
+      "cons": [
+        "Non-touchscreen; integrated graphics only"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "27-CY0650",
+          "url": "https://www.abt.com/HP-OmniStudio-27-Inch-All-In-One-Desktop-Computer-Intel-Core-Ultra-5-322-16GB-RAM-1TB-SSD-in-Cotton-White-27CY0650/p/243907.html",
+          "note": "In stock · 27\" QHD 100Hz"
+        }
+      ]
+    },
+    {
+      "id": "hp-omnistudio-x-27-target",
+      "name": "HP OmniStudio X 27\" All-in-One (Core Ultra 5 226V)",
+      "brand": "HP",
+      "device_type": "desktop",
+      "category": "all_in_one",
+      "form_factor": "27\" All-in-One",
+      "year": 2025,
+      "badge": "47% Off Target Deal",
+      "specs": {
+        "cpu_key": "Intel Core Ultra 5 226V",
+        "gpu_key": "Intel Arc (Integrated)",
+        "ram_gb": 16,
+        "ram_type": "LPDDR5X",
+        "storage_gb": 512,
+        "storage_type": "NVMe SSD",
+        "display": { "size": 27, "panel": "FHD IPS", "res": "1920x1080", "hz": 60, "nits": 300, "touch": false },
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.3",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 1
+      },
+      "pros": [
+        "Massive $850 off (47% discount) at Target — $949.99 down from $1,799.99",
+        "Includes wireless keyboard, wireless mouse, pop-up webcam, and Intel Arc graphics"
+      ],
+      "cons": [
+        "1080p resolution stretched across 27 inches is less sharp than QHD/4.5K"
+      ],
+      "offers": [
+        {
+          "retailer": "target",
+          "sku": "1003329807",
+          "url": "https://www.target.com/p/hp-inc-omnistudio-x-all-in-one-computer-27-fhd-intel-core-ultra-5-16-gb-512-gb-ssd/-/A-1003329807",
+          "note": "Save $850 (47% off) · Free delivery"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-ideacentre-aio-27-13620h",
+      "name": "Lenovo IdeaCentre AIO 27\" Touch (Core i7-13620H)",
+      "brand": "Lenovo",
+      "device_type": "desktop",
+      "category": "all_in_one",
+      "form_factor": "27\" All-in-One",
+      "year": 2025,
+      "specs": {
+        "cpu_key": "Intel Core i7-13620H",
+        "gpu_key": "Intel Graphics",
+        "ram_gb": 16,
+        "ram_type": "DDR5-5200",
+        "storage_gb": 512,
+        "storage_type": "NVMe SSD",
+        "display": { "size": 27, "panel": "FHD IPS Touch", "res": "1920x1080", "hz": 60, "nits": 300, "touch": true },
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · HDMI-In & HDMI-Out",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 1
+      },
+      "pros": [
+        "HDMI-In lets you use the 27\" touchscreen as an external monitor for a laptop or console",
+        "Built-in Qi wireless phone charger on the stand + 5MP Windows Hello webcam"
+      ],
+      "cons": [
+        "1080p panel at 27 inches; 13th-gen Intel chip"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "F0HM000RUS",
+          "url": "https://www.abt.com/Lenovo-IdeaCentre-All-in-One-Desktop-27-Inch-Intel-Core-i7-13620H-16GB-RAM-512GB-SSD-Intel-UHD-Graphics-in-Luna-Gray-F0HM000RUS/p/207945.html",
+          "note": "Touchscreen + Qi charging base"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-a105-aio-24-target",
+      "name": "Lenovo A105 23.8\" FHD IPS All-in-One (Ryzen 5)",
+      "brand": "Lenovo",
+      "device_type": "desktop",
+      "category": "all_in_one",
+      "form_factor": "24\" All-in-One",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen 5 40",
+        "gpu_key": "AMD Radeon 610M",
+        "ram_gb": 8,
+        "ram_type": "LPDDR5",
+        "storage_gb": 512,
+        "storage_type": "NVMe SSD",
+        "display": { "size": 23.8, "panel": "FHD IPS 99% sRGB", "res": "1920x1080", "hz": 60, "nits": 250, "touch": false },
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.2 · GbE",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 1
+      },
+      "pros": [
+        "38% off ($619.99) at Target for a clean 23.8\" 99% sRGB IPS all-in-one with 512GB SSD",
+        "Includes keyboard & mouse; great family kitchen/study computer"
+      ],
+      "cons": [
+        "8GB soldered RAM and entry quad-core CPU — keep workloads to web/Office"
+      ],
+      "offers": [
+        {
+          "retailer": "target",
+          "sku": "1014590955",
+          "url": "https://www.target.com/p/lenovo-a105-23-8-fhd-ips-all-in-one-desktop-computer-amd-ryzen-5-40-8gb-ram-512gb-ssd-cloud-grey-amd-ryzen-5-40-quad-core-8gb-lpddr5-ram/-/A-1014590955",
+          "note": "Save $380 (38% off) at Target"
+        }
+      ]
+    },
+    {
+      "id": "hp-omnidesk-u7-265",
+      "name": "HP OmniDesk Desktop (Core Ultra 7 265, 16GB / 1TB)",
+      "brand": "HP",
+      "device_type": "desktop",
+      "category": "office_tower",
+      "form_factor": "Home / Office Tower",
+      "year": 2025,
+      "badge": "Best Office Desktop",
+      "specs": {
+        "cpu_key": "Intel Core Ultra 7 265",
+        "gpu_key": "Intel Graphics",
+        "ram_gb": 16,
+        "ram_type": "DDR5",
+        "storage_gb": 1000,
+        "storage_type": "NVMe SSD",
+        "cooling": "Quiet Air",
+        "psu_w": 350,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.4",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "20-core Intel Core Ultra 7 265 + 16GB DDR5 + 1TB SSD in a stylish Dark Wood tower",
+        "Save up to $240 off $1,419.99 at Best Buy"
+      ],
+      "cons": [
+        "Low-wattage PSU limits adding high-power discrete GPUs"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "JJGQJRKGRQ",
+          "url": "https://www.bestbuy.com/product/hp-omnidesk-desktop-intel-core-ultra-7-265-2025-16gb-ddr5-memory-1tb-ssd-dark-wood/JJGQJRKGRQ",
+          "note": "Save $240 · Sold by Best Buy"
+        }
+      ]
+    },
+    {
+      "id": "hp-omnidesk-u5-225",
+      "name": "HP OmniDesk AI Desktop (Core Ultra 5 225, 16GB / 512GB)",
+      "brand": "HP",
+      "device_type": "desktop",
+      "category": "office_tower",
+      "form_factor": "Home / Office Tower",
+      "year": 2025,
+      "specs": {
+        "cpu_key": "Intel Core Ultra 5 225",
+        "gpu_key": "Intel Graphics",
+        "ram_gb": 16,
+        "ram_type": "DDR5-5600",
+        "storage_gb": 512,
+        "storage_type": "NVMe SSD",
+        "cooling": "Quiet Air",
+        "psu_w": 280,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.3 · 10 USB Ports",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "10 USB ports (2x USB-C + 8x USB-A), HDMI + DisplayPort, wireless keyboard & mouse included",
+        "Compact Dark Wood desk-friendly design"
+      ],
+      "cons": [
+        "Best Buy's Ultra 7 265 / 1TB version is roughly the same price when on sale"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "M03-0010",
+          "url": "https://www.abt.com/HP-OmniDesk-AI-Desktop-Computer-Intel-Core-Ultra-5-225-16GB-RAM-512GB-SSD-in-Dark-Wood-M030010/p/229692.html",
+          "note": "In stock · Includes wireless KB/M"
+        }
+      ]
+    },
+    {
+      "id": "hp-omnidesk-8500g",
+      "name": "HP OmniDesk Desktop (Ryzen 5 8500G, 8GB / 512GB)",
+      "brand": "HP",
+      "device_type": "desktop",
+      "category": "office_tower",
+      "form_factor": "Home / Office Tower",
+      "year": 2025,
+      "specs": {
+        "cpu_key": "AMD Ryzen 5 8500G",
+        "gpu_key": "AMD Radeon 740M",
+        "ram_gb": 8,
+        "ram_type": "DDR5-5200",
+        "storage_gb": 512,
+        "storage_type": "NVMe SSD",
+        "cooling": "Quiet Air",
+        "psu_w": 280,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.4",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Clean Gray Wood home tower with AMD Ryzen 5 8500G and wireless keyboard & mouse",
+        "Upgradeable DDR5 memory slots"
+      ],
+      "cons": [
+        "Only 8GB RAM stock — plan to add a second 8GB/16GB stick"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "M02-0310",
+          "url": "https://www.abt.com/HP-OmniDesk-Desktop-AMD-Ryzen-5-8500G-8GB-RAM-512GB-SSD-in-Gray-Wood-M020310/p/221747.html",
+          "note": "In stock · Gray Wood finish"
+        }
+      ]
+    },
+    {
+      "id": "powerspec-b687-14400",
+      "name": "PowerSpec B687 Everyday Desktop (Core i5-14400)",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "office_tower",
+      "form_factor": "Mid Tower",
+      "year": 2025,
+      "badge": "Best Budget Tower",
+      "specs": {
+        "cpu_key": "Intel Core i5-14400",
+        "gpu_key": "Intel Graphics",
+        "ram_gb": 16,
+        "ram_type": "DDR4/DDR5",
+        "storage_gb": 500,
+        "storage_type": "NVMe SSD",
+        "cooling": "Air Cooler",
+        "psu_w": 500,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 6 · GbE",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "$699.99 ($100 off) for a 10-core Intel Core i5-14400 tower with zero bloatware and Win 11 Pro",
+        "Standard ATX components make RAM, storage, or GPU upgrades simple"
+      ],
+      "cons": [
+        "No dedicated GPU out of the box; 500GB base SSD"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "675306",
+          "url": "https://www.microcenter.com/product/677826/powerspec-b687-desktop-computer",
+          "note": "Save $100 off $799.99"
+        }
+      ]
+    },
+    {
+      "id": "asus-zephyrus-duo-5090",
+      "name": "ASUS ROG Zephyrus Duo Dual-16\" OLED (RTX 5090)",
+      "brand": "ASUS",
+      "device_type": "laptop",
+      "category": "gaming_laptop",
+      "form_factor": "16\" Dual-Screen Gaming",
+      "year": 2026,
+      "badge": "Flagship Gaming Laptop",
+      "specs": {
+        "cpu_key": "Intel Core Ultra 9 386H",
+        "gpu_key": "RTX 5090 Laptop",
+        "gpu_tgp_w": 150,
+        "ram_gb": 32,
+        "ram_type": "LPDDR5X",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 16, "panel": "Dual 16\" 3K OLED Touch", "res": "2880x1800", "hz": 120, "nits": 500, "touch": true },
+        "battery_wh": 90,
+        "weight_lb": 5.8,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 7 · BT 5.4",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Dual 16\" OLED touchscreens + 24GB VRAM RTX 5090 Laptop GPU",
+        "Available at both Best Buy and Micro Center"
+      ],
+      "cons": [
+        "$5,499.99 flagship price; soldered RAM"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "6679872",
+          "url": "https://www.bestbuy.com/product/asus-rog-zephyrus-duo-dual-16-oled-120hz-touch-gaming-laptop-intel-core-ultra-9-nvidia-rtx-5090-32gb-ram-1tb-ssd-stellar-grey/JJGHGS84V5",
+          "note": "Dual 16\" OLED · Sold by Best Buy"
+        },
+        {
+          "retailer": "microcenter",
+          "sku": "714874",
+          "url": "https://www.microcenter.com/product/714874/asus-rog-zephyrus-duo-16-oled-16-gaming-laptop-computer-stellar-gray",
+          "note": "Micro Center in-store & online"
+        }
+      ]
+    },
+    {
+      "id": "razer-blade-16-2026-5080",
+      "name": "Razer Blade 16 (2026) OLED (RTX 5080)",
+      "brand": "Razer",
+      "device_type": "laptop",
+      "category": "gaming_laptop",
+      "form_factor": "16\" CNC Slim Gaming",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen AI 9 HX 370",
+        "gpu_key": "RTX 5080 Laptop",
+        "gpu_tgp_w": 155,
+        "ram_gb": 32,
+        "ram_type": "LPDDR5X",
+        "storage_gb": 2000,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 16, "panel": "QHD+ OLED", "res": "2560x1600", "hz": 240, "nits": 400, "touch": false },
+        "battery_wh": 90,
+        "weight_lb": 4.7,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 7 · BT 5.4",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Machined aluminum chassis under 4.8 lbs with 240Hz QHD+ OLED & 16GB RTX 5080",
+        "$300 cheaper at Micro Center ($3,699.99) than Razer Direct ($3,999.99)"
+      ],
+      "cons": [
+        "Soldered RAM; runs warmer than thicker 16\" gaming laptops"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "713640",
+          "url": "https://www.microcenter.com/product/713640/razer-blade-16-(2026)-oled-16-gaming-laptop-computer-black",
+          "note": "Save $300 vs Razer Direct"
+        },
+        {
+          "retailer": "razer",
+          "sku": "RZ09-05818EN3-R3U1",
+          "url": "https://www.razer.com/gaming-laptops/razer-blade-16/RZ09-05818EN3-R3U1",
+          "note": "Direct from Razer"
+        }
+      ]
+    },
+    {
+      "id": "msi-stealth-a16-5080",
+      "name": "MSI Stealth A16 AI+ 16\" OLED (RTX 5080)",
+      "brand": "MSI",
+      "device_type": "laptop",
+      "category": "gaming_laptop",
+      "form_factor": "16\" Thin & Light Gaming",
+      "year": 2026,
+      "badge": "Best RTX 5080 Laptop Value",
+      "specs": {
+        "cpu_key": "AMD Ryzen AI 9 HX 370",
+        "gpu_key": "RTX 5080 Laptop",
+        "gpu_tgp_w": 135,
+        "ram_gb": 32,
+        "ram_type": "LPDDR5X",
+        "storage_gb": 2000,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 16, "panel": "QHD+ OLED", "res": "2560x1600", "hz": 240, "nits": 400, "touch": false },
+        "battery_wh": 99.9,
+        "weight_lb": 4.63,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 7 · BT 5.4 · USB4",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "$550+ cheaper than Razer Blade 16 with RTX 5080 16GB, 240Hz OLED, 2TB SSD, and 99.9Wh battery",
+        "4.63 lbs with Windows 11 Pro, IR Windows Hello camera, and Wi-Fi 7"
+      ],
+      "cons": [
+        "Slim chassis caps RTX 5080 wattage below chunky 175W desktop replacements"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "STEALTHA16A3076",
+          "url": "https://www.abt.com/MSI-Stealth-A16-AI-16-Inch-QHD-OLED-Gaming-Laptop-in-Core-Black-STEALTHA16A3076/p/248734.html",
+          "note": "In stock · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "asus-rog-strix-g16-9955hx3d",
+      "name": "ASUS ROG Strix G16 (Ryzen 9 9955HX3D + RTX 5070 Ti)",
+      "brand": "ASUS",
+      "device_type": "laptop",
+      "category": "gaming_laptop",
+      "form_factor": "16\" Performance Gaming",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen 9 9955HX3D",
+        "gpu_key": "RTX 5070 Ti Laptop",
+        "gpu_tgp_w": 140,
+        "ram_gb": 32,
+        "ram_type": "DDR5-5600",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 16, "panel": "WQXGA IPS 300Hz", "res": "2560x1600", "hz": 300, "nits": 500, "touch": false },
+        "battery_wh": 90,
+        "weight_lb": 5.51,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · Dual USB4 · RJ-45",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "16-core Ryzen 9 9955HX3D (144MB cache!) + full-power 140W RTX 5070 Ti 12GB",
+        "Ultra-fast 300Hz 2560x1600 matte IPS panel + upgradeable DDR5 RAM"
+      ],
+      "cons": [
+        "5.51 lbs + 280W charger; IPS rather than OLED"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "G614FR-DB96",
+          "url": "https://www.abt.com/ASUS-ROG-Strix-G16-G614-Gaming-Laptop-16-Inch-AMD-Ryzen-9-9955HX3D-32GB-RAM-1TB-SSD-NVIDIA-GeForce-RTX-5070-Ti-12GB-in-Eclipse-Gray-G614FRDB96/p/248792.html",
+          "note": "In stock · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-legion-pro-7i-5070ti",
+      "name": "Lenovo Legion Pro 7i 16\" OLED (Core Ultra 9 290HX Plus + RTX 5070 Ti)",
+      "brand": "Lenovo",
+      "device_type": "laptop",
+      "category": "gaming_laptop",
+      "form_factor": "16\" Performance Gaming",
+      "year": 2026,
+      "badge": "Best High-End Gaming Laptop",
+      "specs": {
+        "cpu_key": "Intel Core Ultra 9 290HX Plus",
+        "gpu_key": "RTX 5070 Ti Laptop",
+        "gpu_tgp_w": 140,
+        "ram_gb": 32,
+        "ram_type": "DDR5",
+        "storage_gb": 2000,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 16, "panel": "WQXGA OLED HDR1000", "res": "2560x1600", "hz": 240, "nits": 500, "touch": false },
+        "battery_wh": 99.9,
+        "weight_lb": 5.7,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 7 · 2.5GbE LAN",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Huge $1,100 discount (28% off) at B&H Photo — $2,799 with 24-core 290HX Plus, 32GB RAM, 2TB SSD",
+        "DisplayHDR True Black 1000 240Hz G-SYNC OLED + full-power 140W RTX 5070 Ti 12GB + 2.5GbE"
+      ],
+      "cons": [
+        "Heavy performance chassis (5.7 lbs)"
+      ],
+      "offers": [
+        {
+          "retailer": "bhphoto",
+          "sku": "83F500N1US",
+          "url": "https://www.bhphotovideo.com/c/product/1976536-REG/lenovo_83f500n1us_16_legion_pro_7i.html",
+          "note": "Save $1,100 (28% off $3,899) · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "acer-predator-neo-16s-5070ti",
+      "name": "Acer Predator Helios Neo 16S AI OLED (RTX 5070 Ti)",
+      "brand": "Acer",
+      "device_type": "laptop",
+      "category": "gaming_laptop",
+      "form_factor": "16\" Slim Gaming",
+      "year": 2026,
+      "badge": "Best 12GB VRAM Laptop Deal",
+      "specs": {
+        "cpu_key": "Intel Core Ultra 9 275HX",
+        "gpu_key": "RTX 5070 Ti Laptop",
+        "gpu_tgp_w": 115,
+        "ram_gb": 16,
+        "ram_type": "DDR5",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 16, "panel": "2.5K OLED", "res": "2560x1600", "hz": 240, "nits": 400, "touch": false },
+        "battery_wh": 76,
+        "weight_lb": 5.1,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Under $2,000 for an OLED 2.5K screen + Core Ultra 9 + 12GB RTX 5070 Ti",
+        "Upgradeable RAM & second M.2 SSD slot"
+      ],
+      "cons": [
+        "Slim chassis caps GPU wattage below full 140W; starts at 16GB RAM"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "6677629",
+          "url": "https://www.bestbuy.com/product/acer-predator-neo-gaming-laptop-16-oled-intel-core-ultra-9-series-2-2026-2-5k-rtx-5070-ti-16gb-memory-1tb-storage-obsidian-black/JJ8V8HPCT4",
+          "note": "Best Buy nationwide stock"
+        }
+      ]
+    },
+    {
+      "id": "framework-16-rtx5070",
+      "name": "Framework Laptop 16 (Modular RTX 5070)",
+      "brand": "Framework",
+      "device_type": "laptop",
+      "category": "gaming_laptop",
+      "form_factor": "16\" Modular Laptop",
+      "year": 2026,
+      "badge": "Most Upgradeable Laptop",
+      "specs": {
+        "cpu_key": "AMD Ryzen AI 7 350",
+        "gpu_key": "RTX 5070 Laptop",
+        "gpu_tgp_w": 100,
+        "ram_gb": 32,
+        "ram_type": "DDR5-5600",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 16, "panel": "WQXGA IPS Matte", "res": "2560x1600", "hz": 165, "nits": 500, "touch": false },
+        "battery_wh": 85,
+        "weight_lb": 5.3,
+        "os": "Windows 11 Home / Linux Ready",
+        "wifi": "Wi-Fi 7 · 6x Expansion Cards",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Only laptop on the market with a user-swappable GPU bay, swappable ports, and open repairability",
+        "First-class Linux + Windows 11 support, dual RAM slots, dual M.2 slots"
+      ],
+      "cons": [
+        "Costs more per FPS than fixed-chassis gaming laptops"
+      ],
+      "offers": [
+        {
+          "retailer": "framework",
+          "sku": "FW16-AI7-5070",
+          "url": "https://frame.work/products/laptop16-amd-ai300/configuration/new",
+          "note": "Custom configurable direct from Framework"
+        }
+      ]
+    },
+    {
+      "id": "msi-raider-16-5070",
+      "name": "MSI Raider 16 Max HX OLED (RTX 5070)",
+      "brand": "MSI",
+      "device_type": "laptop",
+      "category": "gaming_laptop",
+      "form_factor": "16\" Performance Gaming",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Intel Core Ultra 9 275HX",
+        "gpu_key": "RTX 5070 Laptop",
+        "gpu_tgp_w": 115,
+        "ram_gb": 32,
+        "ram_type": "DDR5",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 16, "panel": "QHD+ OLED", "res": "2560x1600", "hz": 240, "nits": 450, "touch": false },
+        "battery_wh": 99.9,
+        "weight_lb": 5.9,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 7 · 2.5GbE",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Full 115W RTX 5070, 32GB DDR5, 240Hz OLED, and 99.9Wh battery",
+        "Strong Micro Center Platinum Collection build"
+      ],
+      "cons": [
+        "Acer Helios Neo 16S offers 12GB RTX 5070 Ti for $300 less"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "709074",
+          "url": "https://www.microcenter.com/product/709074/msi-raider-16-max-hx-b2wh-004us-oled-16-gaming-laptop-computer-platinum-collection-core-black",
+          "note": "Micro Center Platinum Collection"
+        }
+      ]
+    },
+    {
+      "id": "asus-zephyrus-g14-5060",
+      "name": "ASUS ROG Zephyrus G14 14\" 3K OLED (RTX 5060)",
+      "brand": "ASUS",
+      "device_type": "laptop",
+      "category": "gaming_laptop",
+      "form_factor": "14\" Ultraportable Gaming",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen 9 270",
+        "gpu_key": "RTX 5060 Laptop",
+        "gpu_tgp_w": 90,
+        "ram_gb": 16,
+        "ram_type": "LPDDR5X",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 14, "panel": "3K OLED 120Hz", "res": "2880x1800", "hz": 120, "nits": 400, "touch": false },
+        "battery_wh": 73,
+        "weight_lb": 3.3,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 7 · BT 5.4",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 1
+      },
+      "pros": [
+        "CNC aluminum 3.3 lb ultraportable with gorgeous 14\" 3K 120Hz OLED and RTX 5060",
+        "MacBook-grade build quality and speakers for gaming + travel"
+      ],
+      "cons": [
+        "16GB soldered RAM at $2,299.99 is tight for long-term pro use"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "JJGGLH72GT",
+          "url": "https://www.bestbuy.com/product/asus-rog-zephyrus-g14-14-3k-oled-120hz-gaming-laptop-amd-ryzen-9-270-16gb-memory-geforce-rtx-5060-1tb-storage-platinum-white/JJGGLH72GT",
+          "note": "Platinum White · Sold by Best Buy"
+        }
+      ]
+    },
+    {
+      "id": "asus-tuf-a16-5060",
+      "name": "ASUS TUF Gaming A16 16\" (Ryzen 7 260 + RTX 5060)",
+      "brand": "ASUS",
+      "device_type": "laptop",
+      "category": "gaming_laptop",
+      "form_factor": "16\" Mainstream Gaming",
+      "year": 2025,
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 260",
+        "gpu_key": "RTX 5060 Laptop",
+        "gpu_tgp_w": 115,
+        "ram_gb": 16,
+        "ram_type": "DDR5-5600",
+        "storage_gb": 512,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 16, "panel": "WUXGA IPS 144Hz", "res": "1920x1200", "hz": 144, "nits": 300, "touch": false },
+        "battery_wh": 90,
+        "weight_lb": 4.85,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Full-power 115W RTX 5060 + 90Wh battery + MIL-STD-810H durability + dual RAM/SSD slots",
+        "Available in stock at both Abt Electronics and ASUS eShop"
+      ],
+      "cons": [
+        "512GB base SSD; Lenovo Legion 5 OLED gives a much better display for $300 less"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "FA608UMI-NB73",
+          "url": "https://www.abt.com/ASUS-TUF-Gaming-A16-Laptop-16-Inch-AMD-Ryzen-7-260-16GB-RAM-512GB-SSD-NVIDIA-GeForce-RTX-5060-in-Black-FA608UMINB73/p/248139.html",
+          "note": "In stock · Free shipping"
+        },
+        {
+          "retailer": "asus",
+          "sku": "FA608UMI-NB73",
+          "url": "https://eshop.asus.com/us/rog/90nr0kv1-m00fb0-asus-tuf-gaming-a16-2025.html",
+          "note": "Direct from ASUS eShop"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-legion-5-oled-5060",
+      "name": "Lenovo Legion 5 15.1\" WQXGA OLED (RTX 5060)",
+      "brand": "Lenovo",
+      "device_type": "laptop",
+      "category": "gaming_laptop",
+      "form_factor": "15.1\" Mainstream Gaming",
+      "year": 2025,
+      "badge": "Best Mid-Range Gaming Laptop",
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 260",
+        "gpu_key": "RTX 5060 Laptop",
+        "gpu_tgp_w": 115,
+        "ram_gb": 16,
+        "ram_type": "DDR5-5600",
+        "storage_gb": 512,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 15.1, "panel": "WQXGA OLED 165Hz", "res": "2560x1600", "hz": 165, "nits": 500, "touch": false },
+        "battery_wh": 80,
+        "weight_lb": 4.4,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 7 · BT 5.4",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "165Hz 2560x1600 OLED + full-power RTX 5060 + upgradeable RAM/SSD under $1,500",
+        "Lighter 4.4 lb chassis that works great for school, travel, and gaming"
+      ],
+      "cons": [
+        "512GB base SSD (second M.2 slot open for cheap expansion)"
+      ],
+      "offers": [
+        {
+          "retailer": "walmart",
+          "sku": "17103273135",
+          "url": "https://www.walmart.com/ip/Lenovo-Legion-5-15-1-OLED-WQXGA-165HZ-Gaming-Notebook-AMD-Ryzen-7-260-16GB-RAM-512GB-SSD-NVIDIA-GeForce-RTX-5060-Eclipse-Black/17103273135",
+          "note": "Authorized Lenovo partner via Walmart"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-loq-15-5050",
+      "name": "Lenovo LOQ 15AHP10 15.6\" (Ryzen 5 220 + RTX 5050)",
+      "brand": "Lenovo",
+      "device_type": "laptop",
+      "category": "gaming_laptop",
+      "form_factor": "15.6\" Budget Gaming",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "AMD Ryzen 5 220",
+        "gpu_key": "RTX 5050 Laptop",
+        "gpu_tgp_w": 100,
+        "ram_gb": 16,
+        "ram_type": "DDR5-5600",
+        "storage_gb": 512,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 15.6, "panel": "FHD IPS 144Hz G-SYNC", "res": "1920x1080", "hz": 144, "nits": 300, "touch": false },
+        "battery_wh": 60,
+        "weight_lb": 5.2,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6 · BT 5.2",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "Full-power 100W RTX 5050 8GB + 100% sRGB G-SYNC 144Hz screen",
+        "Upgradeable DDR5 RAM and dual M.2 SSD slots"
+      ],
+      "cons": [
+        "60Wh battery and 5.2 lb weight"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "83JG000JUS",
+          "url": "https://www.abt.com/Lenovo-LOQ-15AHP10-Gaming-Laptop-15.6-Inch-AMD-Ryzen-5-220-16GB-RAM-512GB-SSD-NVIDIA-GeForce-RTX-5050-8GB-in-Luna-Grey-83JG000JUS/p/249177.html",
+          "note": "In stock · 100W full-power RTX 5050"
+        }
+      ]
+    },
+    {
+      "id": "msi-cyborg-15-5050",
+      "name": "MSI Cyborg 15 B2RW (Core 5 210H + RTX 5050, 1TB)",
+      "brand": "MSI",
+      "device_type": "laptop",
+      "category": "gaming_laptop",
+      "form_factor": "15.6\" Budget Gaming",
+      "year": 2026,
+      "badge": "Best Budget Gaming Laptop",
+      "specs": {
+        "cpu_key": "Intel Core 5 210H",
+        "gpu_key": "RTX 5050 Laptop",
+        "gpu_tgp_w": 65,
+        "ram_gb": 16,
+        "ram_type": "DDR5-5600",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 15.6, "panel": "FHD IPS 144Hz", "res": "1920x1080", "hz": 144, "nits": 250, "touch": false },
+        "battery_wh": 53.5,
+        "weight_lb": 4.37,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · BT 5.3",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 1
+      },
+      "pros": [
+        "1TB NVMe SSD + 16GB DDR5 + RTX 5050 8GB GDDR7 for $1,199",
+        "Lighter than most budget gaming laptops at 4.37 lbs"
+      ],
+      "cons": [
+        "Lower GPU power limit and dimmer screen than Lenovo LOQ 15"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "CYBORG15B2258",
+          "url": "https://www.abt.com/MSI-Cyborg-15-B2RW-Gaming-Laptop-15.6-Inch-FHD-Intel-Core-5-210H-16GB-RAM-1TB-SSD-NVIDIA-GeForce-RTX-5050-8GB-in-Translucent-Black-CYBORG15B2258/p/253128.html",
+          "note": "In stock · 1TB SSD"
+        }
+      ]
+    },
+    {
+      "id": "macbook-pro-16-m5max-36-2tb",
+      "name": "Apple 16\" MacBook Pro (M5 Max 32C, 36GB / 2TB)",
+      "brand": "Apple",
+      "device_type": "laptop",
+      "category": "macbook",
+      "form_factor": "16.2\" Pro Workstation Laptop",
+      "year": 2026,
+      "badge": "Flagship Creator Laptop",
+      "specs": {
+        "cpu_key": "Apple M5 Max (18-core)",
+        "gpu_key": "Apple M5 Max (32-core)",
+        "ram_gb": 36,
+        "ram_type": "Unified Memory",
+        "storage_gb": 2000,
+        "storage_type": "Apple NVMe SSD",
+        "display": { "size": 16.2, "panel": "Liquid Retina XDR 120Hz", "res": "3456x2234", "hz": 120, "nits": 1000, "touch": false },
+        "battery_wh": 100,
+        "weight_lb": 4.7,
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 3x TB5 · SDXC · HDMI",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "18-core M5 Max + 32-core GPU + 36GB RAM + 2TB SSD + 1600-nit peak Mini-LED XDR",
+        "Full performance unplugged on battery + 3x Thunderbolt 5 & built-in SDXC slot"
+      ],
+      "cons": [
+        "Premium price ($3,899+); macOS game catalog smaller than Windows"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "JJGCQLZZCG",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-16-inch-laptop-m5-max-chip-with-18-core-cpu-and-32-core-gpu-36gb-memory-2tb-ssd-space-black/JJGCQLZZCG",
+          "note": "Best street price at Best Buy"
+        },
+        {
+          "retailer": "abt",
+          "sku": "MGED4LL/A",
+          "url": "https://www.abt.com/Apple-MacBook-Pro-Laptop-16.2-Inch-M5-Max-Chip-18-Core-CPU-32-Core-GPU-36GB-RAM-2TB-SSD-in-Space-Black-MGED4LLA/p/240259.html",
+          "note": "Authorized Apple dealer · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "macbook-pro-14-m5pro-24-1tb",
+      "name": "Apple 14\" MacBook Pro (M5 Pro 15C, 24GB / 1TB)",
+      "brand": "Apple",
+      "device_type": "laptop",
+      "category": "macbook",
+      "form_factor": "14.2\" Pro Laptop",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Apple M5 Pro (15-core)",
+        "gpu_key": "Apple M5 Pro (16-core)",
+        "ram_gb": 24,
+        "ram_type": "Unified Memory",
+        "storage_gb": 1000,
+        "storage_type": "Apple NVMe SSD",
+        "display": { "size": 14.2, "panel": "Liquid Retina XDR 120Hz", "res": "3024x1964", "hz": 120, "nits": 1000, "touch": false },
+        "battery_wh": 72.4,
+        "weight_lb": 3.5,
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 3x TB5 · SDXC · HDMI",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "15-core M5 Pro + 24GB RAM + 1TB SSD + 3x Thunderbolt 5 in a portable 3.5 lb frame",
+        "22-hour battery life with 1000-nit sustained Mini-LED XDR screen"
+      ],
+      "cons": [
+        "Non-upgradeable internals"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "MGDR4LL/A",
+          "url": "https://www.abt.com/Apple-MacBook-Pro-Laptop-14.2-Inch-M5-Pro-Chip-15-Core-CPU-16-Core-GPU-24GB-RAM-1TB-SSD-in-Space-Black-MGDR4LLA/p/240250.html",
+          "note": "In stock · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "macbook-pro-14-m6-16-1tb",
+      "name": "Apple 14\" MacBook Pro (M6, 16GB / 1TB)",
+      "brand": "Apple",
+      "device_type": "laptop",
+      "category": "macbook",
+      "form_factor": "14.2\" Pro Laptop",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Apple M6 (12-core)",
+        "gpu_key": "Apple M6 (12-core)",
+        "ram_gb": 16,
+        "ram_type": "Unified Memory",
+        "storage_gb": 1000,
+        "storage_type": "Apple NVMe SSD",
+        "display": { "size": 14.2, "panel": "Liquid Retina XDR 120Hz", "res": "3024x1964", "hz": 120, "nits": 1000, "touch": false },
+        "battery_wh": 72.4,
+        "weight_lb": 3.4,
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 3x TB4 · SDXC · HDMI",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "2nm M6 single-core speed king + 120Hz Mini-LED XDR + active cooling + SDXC slot + 1TB SSD",
+        "24-hour rated battery life"
+      ],
+      "cons": [
+        "16GB RAM (vs 24GB on the M5 Pro model)"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "JJGCQYK2SH",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m6-chip-with-12-core-cpu-and-12-core-gpu-16gb-memory-1tb-ssd-space-black/JJGCQYK2SH",
+          "note": "Best Buy street deal"
+        },
+        {
+          "retailer": "abt",
+          "sku": "MHWT4LL/A",
+          "url": "https://www.abt.com/Apple-MacBook-Pro-Laptop-14.2-Inch-M6-Chip-12-Core-CPU-12-Core-GPU-16GB-RAM-1TB-SSD-in-Space-Black-MHWT4LLA/p/252936.html",
+          "note": "Authorized Apple dealer"
+        }
+      ]
+    },
+    {
+      "id": "macbook-air-13-m5-24-1tb",
+      "name": "Apple 13.6\" MacBook Air (M5, 24GB / 1TB)",
+      "brand": "Apple",
+      "device_type": "laptop",
+      "category": "macbook",
+      "form_factor": "13.6\" Ultrabook",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Apple M5 (10-core)",
+        "gpu_key": "Apple M5 (10-core)",
+        "ram_gb": 24,
+        "ram_type": "Unified Memory",
+        "storage_gb": 1000,
+        "storage_type": "Apple NVMe SSD",
+        "display": { "size": 13.6, "panel": "Liquid Retina IPS", "res": "2560x1664", "hz": 60, "nits": 500, "touch": false },
+        "battery_wh": 53.8,
+        "weight_lb": 2.7,
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 2x TB4 · MagSafe 3",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "Future-proof 24GB RAM + 1TB SSD in a silent 2.7 lb aluminum Air",
+        "Multi-retailer deals at Best Buy and Amazon"
+      ],
+      "cons": [
+        "60Hz display and no HDMI or SD card slot"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "JJGCQLK3Z4",
+          "url": "https://www.bestbuy.com/product/apple-macbook-air-13-inch-laptop-m5-chip-with-10-core-cpu-and-10-core-gpu-24gb-memory-1tb-ssd-midnight/JJGCQLK3Z4",
+          "note": "Best Buy Midnight config"
+        },
+        {
+          "retailer": "amazon",
+          "sku": "B0GR11MSHY",
+          "url": "https://www.amazon.com/dp/B0GR11MSHY",
+          "note": "Amazon.com listing"
+        }
+      ]
+    },
+    {
+      "id": "macbook-air-15-m5-16-512",
+      "name": "Apple 15.3\" MacBook Air (M5, 16GB / 512GB)",
+      "brand": "Apple",
+      "device_type": "laptop",
+      "category": "macbook",
+      "form_factor": "15.3\" Ultrabook",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Apple M5 (10-core)",
+        "gpu_key": "Apple M5 (10-core)",
+        "ram_gb": 16,
+        "ram_type": "Unified Memory",
+        "storage_gb": 512,
+        "storage_type": "Apple NVMe SSD",
+        "display": { "size": 15.3, "panel": "Liquid Retina IPS", "res": "2880x1864", "hz": 60, "nits": 500, "touch": false },
+        "battery_wh": 66.5,
+        "weight_lb": 3.3,
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 2x TB4 · MagSafe 3",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "Roomy 15.3\" 500-nit screen and 6-speaker sound system at just 3.3 lbs",
+        "Fanless silent M5 chip with 18-hour battery life"
+      ],
+      "cons": [
+        "Only 2 Thunderbolt ports"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "sku": "B0GR114BV7",
+          "url": "https://www.amazon.com/dp/B0GR114BV7",
+          "note": "Amazon deal price"
+        },
+        {
+          "retailer": "abt",
+          "sku": "MDVH4LL/A",
+          "url": "https://www.abt.com/Apple-MacBook-Air-Laptop-15.3-Inch-M5-Chip-10-Core-CPU-10-Core-GPU-16GB-RAM-512GB-SSD-in-Midnight-MDVH4LLA/p/240241.html",
+          "note": "In stock · Save $75 vs MSRP"
+        }
+      ]
+    },
+    {
+      "id": "macbook-air-13-m5-16-512",
+      "name": "Apple 13.6\" MacBook Air (M5, 16GB / 512GB)",
+      "brand": "Apple",
+      "device_type": "laptop",
+      "category": "macbook",
+      "form_factor": "13.6\" Ultrabook",
+      "year": 2026,
+      "badge": "Best Everyday Laptop",
+      "specs": {
+        "cpu_key": "Apple M5 (10-core)",
+        "gpu_key": "Apple M5 (8-core)",
+        "ram_gb": 16,
+        "ram_type": "Unified Memory",
+        "storage_gb": 512,
+        "storage_type": "Apple NVMe SSD",
+        "display": { "size": 13.6, "panel": "Liquid Retina IPS", "res": "2560x1664", "hz": 60, "nits": 500, "touch": false },
+        "battery_wh": 53.8,
+        "weight_lb": 2.71,
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 2x TB4 · MagSafe 3",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "$200 off MSRP ($1,099) sold & shipped by Amazon.com — 16GB RAM + 512GB SSD standard",
+        "2.71 lbs, Wi-Fi 7, 12MP Center Stage webcam, all-day silent battery life"
+      ],
+      "cons": [
+        "No active fan for sustained 3D rendering; 60Hz screen"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "sku": "B0GR1493ZV",
+          "url": "https://www.amazon.com/dp/B0GR1493ZV",
+          "note": "Save $200 · Sold & shipped by Amazon.com"
+        },
+        {
+          "retailer": "abt",
+          "sku": "MDH74LL/A",
+          "url": "https://www.abt.com/Apple-MacBook-Air-Laptop-13.6-Inch-M5-Chip-10-Core-CPU-8-Core-GPU-16GB-RAM-512GB-SSD-in-Silver-MDH74LLA/p/240223.html",
+          "note": "In stock · Silver · Free shipping"
+        }
+      ]
+    },
+    {
+      "id": "macbook-neo-a18pro",
+      "name": "Apple MacBook Neo 13\" (A18 Pro, 8GB / 256GB)",
+      "brand": "Apple",
+      "device_type": "laptop",
+      "category": "macbook",
+      "form_factor": "13\" Budget MacBook",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Apple A18 Pro (6-core)",
+        "gpu_key": "Apple A18 Pro (5-core)",
+        "ram_gb": 8,
+        "ram_type": "LPDDR4X Unified",
+        "storage_gb": 256,
+        "storage_type": "Apple SSD",
+        "display": { "size": 13, "panel": "Liquid Retina IPS", "res": "2408x1506", "hz": 60, "nits": 400, "touch": false },
+        "battery_wh": 46,
+        "weight_lb": 2.7,
+        "os": "macOS",
+        "wifi": "Wi-Fi 7 · 2x USB-C",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 0
+      },
+      "pros": [
+        "Most affordable brand-new MacBook at $699.99 with 16-hour battery and Wi-Fi 7",
+        "Great student & everyday macOS entry point at Target"
+      ],
+      "cons": [
+        "8GB RAM and no backlit keyboard — step up to M5 Air if budget allows"
+      ],
+      "offers": [
+        {
+          "retailer": "target",
+          "sku": "95288385",
+          "url": "https://www.target.com/p/apple-macbook-neo-a18-pro-2026-laptop/-/A-95288385",
+          "note": "In stock at Target · Silver/Blush"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-thinkpad-t14-g7",
+      "name": "Lenovo ThinkPad T14 Gen 7 (14\" Business, 32GB / 1TB)",
+      "brand": "Lenovo",
+      "device_type": "laptop",
+      "category": "creator_business",
+      "form_factor": "14\" Enterprise Business",
+      "year": 2026,
+      "badge": "Best Business Laptop",
+      "specs": {
+        "cpu_key": "Intel Core Ultra 7 365",
+        "gpu_key": "Intel Graphics",
+        "ram_gb": 32,
+        "ram_type": "LPDDR5X-7467 CAMM2",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 TLC Opal SSD",
+        "display": { "size": 14, "panel": "WUXGA IPS Touch 500-nit", "res": "1920x1200", "hz": 60, "nits": 500, "touch": true },
+        "battery_wh": 75,
+        "weight_lb": 3.0,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 7 BE211 · vPro · Fingerprint",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 1
+      },
+      "pros": [
+        "Upgradeable CAMM2 32GB memory, 500-nit matte touchscreen, 75Wh battery, and classic ThinkPad keyboard",
+        "$750 off (23% savings) directly from Lenovo with 1-Yr Onsite Warranty & Win 11 Pro"
+      ],
+      "cons": [
+        "Enterprise pricing ($2,449) vs consumer ultrabooks"
+      ],
+      "offers": [
+        {
+          "retailer": "lenovo",
+          "sku": "21WN00BUUS",
+          "url": "https://www.lenovo.com/us/en/p/laptops/thinkpad/thinkpadt/lenovo-thinkpad-t14-gen-7-14-inch-intel-laptop/21wn00buus",
+          "note": "Save $750 (23% off) · Win 11 Pro"
+        }
+      ]
+    },
+    {
+      "id": "hp-omnibook-x-14-oled",
+      "name": "HP OmniBook X 14\" 2.8K OLED (Core Ultra 7 356H, 24GB / 1TB)",
+      "brand": "HP",
+      "device_type": "laptop",
+      "category": "ultrabook",
+      "form_factor": "14\" Premium Ultrabook",
+      "year": 2026,
+      "specs": {
+        "cpu_key": "Intel Core Ultra 7 356H",
+        "gpu_key": "Intel Arc (Integrated)",
+        "ram_gb": 24,
+        "ram_type": "LPDDR5X",
+        "storage_gb": 1000,
+        "storage_type": "NVMe SSD",
+        "display": { "size": 14, "panel": "2.8K OLED 120Hz Touch", "res": "2880x1800", "hz": 120, "nits": 500, "touch": true },
+        "battery_wh": 70,
+        "weight_lb": 2.87,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 7 · 2x TB4 · HDMI 2.1",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 1
+      },
+      "pros": [
+        "2.8K 120Hz 500-nit OLED touchscreen + 16-core Core Ultra 7 356H + 24GB RAM + 1TB SSD at 2.87 lbs",
+        "Full port selection including 2x Thunderbolt 4, 2x USB-A, and HDMI 2.1"
+      ],
+      "cons": [
+        "Soldered memory; pricier than Snapdragon ultrabooks"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "14-KA0998NR",
+          "url": "https://www.abt.com/HP-OmniBook-X-Laptop-14-Inch-Intel-Core-Ultra-7-356H-24GB-RAM-1TB-SSD-in-Atmospheric-Blue-14KA0998NR/p/243397.html",
+          "note": "In stock · Atmospheric Blue"
+        }
+      ]
+    },
+    {
+      "id": "hp-elitebook-6-g1a-32gb",
+      "name": "HP EliteBook 6 G1a 14\" Business (Ryzen AI 7 350, 32GB / 512GB)",
+      "brand": "HP",
+      "device_type": "laptop",
+      "category": "creator_business",
+      "form_factor": "14\" Business Laptop",
+      "year": 2026,
+      "badge": "Best 32GB Business Value",
+      "specs": {
+        "cpu_key": "AMD Ryzen AI 7 350",
+        "gpu_key": "AMD Radeon 780M",
+        "ram_gb": 32,
+        "ram_type": "DDR5-5600",
+        "storage_gb": 512,
+        "storage_type": "NVMe SSD",
+        "display": { "size": 14, "panel": "WUXGA IPS 800-nit Sure View", "res": "1920x1200", "hz": 60, "nits": 800, "touch": false },
+        "battery_wh": 56,
+        "weight_lb": 3.1,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 6E · 100W USB-C",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": false,
+        "ssd_slots": 1
+      },
+      "pros": [
+        "32GB upgradeable DDR5 + Ryzen AI 7 350 + blazing-bright 800-nit Sure View privacy display for $1,299 ($200 off)",
+        "Radeon 780M iGPU handles light creative and esports workloads effortlessly"
+      ],
+      "cons": [
+        "56Wh battery is smaller than 70Wh+ rivals; 512GB base SSD"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "BY2K9UT/ABA",
+          "url": "https://www.abt.com/HP-EliteBook-6-G1a-Laptop-14-Inch-WUXGA-AMD-Ryzen-AI-7-350-32GB-RAM-512GB-SSD-BY2K9UTABA/p/253731.html",
+          "note": "Save $200 off $1,499 · 32GB DDR5"
+        }
+      ]
+    },
+    {
+      "id": "asus-zenbook-a14-x2elite",
+      "name": "ASUS Zenbook A14 14\" OLED (Snapdragon X2 Elite, 2026)",
+      "brand": "ASUS",
+      "device_type": "laptop",
+      "category": "ultrabook",
+      "form_factor": "14\" Featherweight Ultrabook",
+      "year": 2026,
+      "badge": "Lightest Windows Ultrabook",
+      "specs": {
+        "cpu_key": "Snapdragon X2 Elite",
+        "gpu_key": "Qualcomm Adreno X2",
+        "ram_gb": 16,
+        "ram_type": "LPDDR5X",
+        "storage_gb": 512,
+        "storage_type": "NVMe SSD",
+        "display": { "size": 14, "panel": "2K OLED", "res": "1920x1200", "hz": 60, "nits": 400, "touch": false },
+        "battery_wh": 70,
+        "weight_lb": 2.4,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 7 · Copilot+ PC",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 1
+      },
+      "pros": [
+        "Featherweight 2.4 lb Ceraluminum chassis with 2026 Snapdragon X2 Elite & OLED display",
+        "Multi-day battery life and $150 savings at Best Buy ($1,199)"
+      ],
+      "cons": [
+        "Windows-on-ARM compatibility check needed for niche legacy apps/games"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "6671009",
+          "url": "https://www.bestbuy.com/product/asus-zenbook-a14-14-oled-2k-display-snapdragon-x2-elite-2026-16gb-memory-512gb-storage-copilot-pc-zabriskie-beige/JJGHGSJZ3H/sku/6671009",
+          "note": "Sold by Best Buy · 2.4 lbs"
+        }
+      ]
+    },
+    {
+      "id": "hp-omnibook-3-14-oled",
+      "name": "HP OmniBook 3 14\" OLED (Snapdragon X, 16GB / 256GB)",
+      "brand": "HP",
+      "device_type": "laptop",
+      "category": "ultrabook",
+      "form_factor": "14\" Budget Ultrabook",
+      "year": 2026,
+      "badge": "Best Under-$600 OLED Laptop",
+      "specs": {
+        "cpu_key": "Snapdragon X (8-core)",
+        "gpu_key": "Qualcomm Adreno X1",
+        "ram_gb": 16,
+        "ram_type": "LPDDR5X",
+        "storage_gb": 256,
+        "storage_type": "NVMe SSD",
+        "display": { "size": 14, "panel": "WUXGA OLED", "res": "1920x1200", "hz": 60, "nits": 400, "touch": false },
+        "battery_wh": 59,
+        "weight_lb": 2.9,
+        "os": "Windows 11 Home",
+        "wifi": "Wi-Fi 6E · Copilot+ PC",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 1
+      },
+      "pros": [
+        "14\" 16:10 OLED display + 16GB LPDDR5X + up to 41-hour video playback for $599.99 ($100 off)",
+        "Unmatched everyday value for students, travel, and Office"
+      ],
+      "cons": [
+        "256GB SSD; Windows-on-ARM is not for heavy PC gaming"
+      ],
+      "offers": [
+        {
+          "retailer": "abt",
+          "sku": "14-HZ0288NR",
+          "url": "https://www.abt.com/HP-OmniBook-3-14-Inch-OLED-Laptop-Snapdragon-X-16GB-RAM-256GB-SSD-Windows-11-Home-in-Nouvelle-Silver-14HZ0288NR/p/253613.html",
+          "note": "Save $100 off $699.99 · 14\" OLED"
+        }
+      ]
+    }
+  ]
+}

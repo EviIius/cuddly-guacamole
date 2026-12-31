@@ -1,0 +1,157 @@
+name: Daily Price Refresh & GitHub Pages Deploy
+
+on:
+  schedule:
+    # Runs daily at 11:23 UTC (~6:23 AM ET / 7:23 AM EDT)
+    - cron: "23 11 * * *"
+  workflow_dispatch:
+    inputs:
+      publish_only:
+        description: "Skip live scraping and republish GitHub Pages"
+        type: boolean
+        default: false
+      probe:
+        description: "Run single-URL retailer reachability diagnostic probe only"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "scraper/**"
+      - ".github/workflows/daily-refresh.yml"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: rigindex-pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    if: github.event_name == 'workflow_dispatch' && inputs.probe == true
+    runs-on: ${{ vars.SCRAPER_RUNNER || 'ubuntu-latest' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run polite per-retailer probe
+        env:
+          BESTBUY_API_KEY: ${{ secrets.BESTBUY_API_KEY }}
+        run: python3 -B scraper/probe.py
+
+      - name: Upload probe diagnostics
+        uses: actions/upload-artifact@v4
+        with:
+          name: retailer-probe-results
+          path: scraper/probe-results.json
+          retention-days: 14
+
+  scrape:
+    if: >
+      github.event_name == 'schedule' ||
+      (github.event_name == 'workflow_dispatch' && inputs.publish_only != true && inputs.probe != true)
+    runs-on: ${{ vars.SCRAPER_RUNNER || 'ubuntu-latest' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run scraper unit tests
+        run: python3 -B scraper/test_scraper.py
+
+      - name: Run daily polite price refresh
+        continue-on-error: true
+        env:
+          BESTBUY_API_KEY: ${{ secrets.BESTBUY_API_KEY }}
+        run: python3 -B scraper/scrape.py
+
+      - name: Validate rebuilt dataset and frontend rules
+        run: |
+          python3 -B scraper/test_scraper.py
+          node site/test_app.mjs
+
+      - name: Commit updated systems.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- site/data/systems.json; then
+            echo "No pricing changes detected today."
+            exit 0
+          fi
+          git add site/data/systems.json
+          TODAY=$(date -u +%Y-%m-%d)
+          git commit -m "chore(data): daily price refresh (${TODAY}) [skip ci]"
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            git pull --rebase origin main
+          done
+          exit 1
+
+  publish:
+    needs: [scrape]
+    if: >
+      always() &&
+      !(github.event_name == 'workflow_dispatch' && inputs.probe == true) &&
+      (needs.scrape.result == 'success' || needs.scrape.result == 'skipped')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run full verification suite
+        run: |
+          python3 -B scraper/test_scraper.py
+          node site/test_app.mjs
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: [publish]
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

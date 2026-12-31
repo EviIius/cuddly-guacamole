@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-31",
+  "notes": "Normalized Desktop + Laptop GPU and CPU benchmark reference. GPU perf is scaled with Desktop RTX 5060 = 100 (flagship Desktop RTX 5090 = 325) so Desktop and Laptop GPUs compare accurately on a single scale. CPU multi-thread (mt) and single-thread (st) follow Cinebench 2024 / Geekbench 6 composite scaling.",
+  "retailers": {
+    "microcenter": {
+      "name": "Micro Center",
+      "short": "Micro Center",
+      "domain": "microcenter.com",
+      "url": "https://www.microcenter.com",
+      "color": "#0055a5",
+      "note": "Best in-store PowerSpec & Mac mini deals; many offers require in-store pickup."
+    },
+    "bestbuy": {
+      "name": "Best Buy",
+      "short": "Best Buy",
+      "domain": "bestbuy.com",
+      "url": "https://www.bestbuy.com",
+      "color": "#0046be",
+      "note": "Nationwide stock, 15-day returns, price match guarantee; supports official Products API with key."
+    },
+    "newegg": {
+      "name": "Newegg",
+      "short": "Newegg",
+      "domain": "newegg.com",
+      "url": "https://www.newegg.com",
+      "color": "#d96b12",
+      "note": "Broad custom prebuilt towers (ABS, Skytech, Hoengager) and mini PCs."
+    },
+    "target": {
+      "name": "Target",
+      "short": "Target",
+      "domain": "target.com",
+      "url": "https://www.target.com",
+      "color": "#cc0000",
+      "note": "All-in-One desktops, everyday laptops, MacBook Neo; 5% off with Target Circle Card."
+    },
+    "bhphoto": {
+      "name": "B&H Photo",
+      "short": "B&H Photo",
+      "domain": "bhphotovideo.com",
+      "url": "https://www.bhphotovideo.com",
+      "color": "#7a1f2b",
+      "note": "Authorized Apple, Lenovo Legion & creator workstation dealer with deep clearance discounts."
+    },
+    "walmart": {
+      "name": "Walmart",
+      "short": "Walmart",
+      "domain": "walmart.com",
+      "url": "https://www.walmart.com",
+      "color": "#0071dc",
+      "note": "Aggressive Rollback pricing on CyberPowerPC, iBUYPOWER, and Lenovo Legion laptops."
+    },
+    "amazon": {
+      "name": "Amazon",
+      "short": "Amazon",
+      "domain": "amazon.com",
+      "url": "https://www.amazon.com",
+      "color": "#c77400",
+      "note": "Frequent MacBook Air and Mini PC promos (always verify Sold & Shipped by Amazon.com)."
+    },
+    "abt": {
+      "name": "Abt Electronics",
+      "short": "Abt",
+      "domain": "abt.com",
+      "url": "https://www.abt.com",
+      "color": "#1b5e91",
+      "note": "Authorized dealer for Apple, ASUS, MSI, HP, and Lenovo with live direct price feeds."
+    },
+    "lenovo": {
+      "name": "Lenovo Direct",
+      "short": "Lenovo",
+      "domain": "lenovo.com",
+      "url": "https://www.lenovo.com/us/en/",
+      "color": "#c62828",
+      "note": "Direct factory pricing on Legion Towers, ThinkStation, ThinkCentre Tiny, and ThinkPad."
+    },
+    "asus": {
+      "name": "ASUS eShop",
+      "short": "ASUS",
+      "domain": "eshop.asus.com",
+      "url": "https://eshop.asus.com/us/",
+      "color": "#0d47a1",
+      "note": "Direct OEM storefront for ROG and TUF desktops & laptops."
+    },
+    "razer": {
+      "name": "Razer Direct",
+      "short": "Razer",
+      "domain": "razer.com",
+      "url": "https://www.razer.com",
+      "color": "#2e7d32",
+      "note": "Direct OEM storefront for Razer Blade laptops."
+    },
+    "framework": {
+      "name": "Framework",
+      "short": "Framework",
+      "domain": "frame.work",
+      "url": "https://frame.work",
+      "color": "#455a64",
+      "note": "Modular, user-repairable & upgradeable laptops with swappable GPU bay."
+    }
+  },
+  "gpus": {
+    "RTX 5090 (Desktop)": {
+      "perf": 325,
+      "vram": 32,
+      "tdp_w": 575,
+      "kind": "desktop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Blackwell (2025)",
+      "tier": "Flagship",
+      "note": "Fastest consumer GPU on earth. 32GB GDDR7 crushes 4K maxed gaming, Blender rendering, and large local LLMs."
+    },
+    "RTX 5080 (Desktop)": {
+      "perf": 230,
+      "vram": 16,
+      "tdp_w": 360,
+      "kind": "desktop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Blackwell (2025)",
+      "tier": "Enthusiast",
+      "note": "True 4K high-refresh desktop card with 16GB GDDR7 and DLSS 4 Multi Frame Gen."
+    },
+    "RTX 5070 Ti (Desktop)": {
+      "perf": 195,
+      "vram": 16,
+      "tdp_w": 300,
+      "kind": "desktop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Blackwell (2025)",
+      "tier": "High-End",
+      "note": "The 1440p ultra / 4K high sweet spot with 16GB GDDR7 — beats even a flagship RTX 5090 Laptop GPU."
+    },
+    "RX 9070 XT (Desktop)": {
+      "perf": 188,
+      "vram": 16,
+      "tdp_w": 304,
+      "kind": "desktop_dgpu",
+      "brand": "AMD",
+      "gen": "RDNA 4 (2025)",
+      "tier": "High-End",
+      "note": "AMD's 16GB RDNA 4 value champion; trades blows with the RTX 5070 Ti in rasterization with FSR 4."
+    },
+    "RTX 5070 (Desktop)": {
+      "perf": 155,
+      "vram": 12,
+      "tdp_w": 250,
+      "kind": "desktop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Blackwell (2025)",
+      "tier": "Upper-Mid",
+      "note": "Strong 1440p desktop card with 12GB GDDR7; roughly matches an RTX 5080 Laptop GPU."
+    },
+    "RTX 5060 Ti 16GB (Desktop)": {
+      "perf": 128,
+      "vram": 16,
+      "tdp_w": 180,
+      "kind": "desktop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Blackwell (2025)",
+      "tier": "Mid-Range",
+      "note": "Great 1440p and local-AI entry card thanks to 16GB GDDR7 VRAM."
+    },
+    "RTX 5060 (Desktop)": {
+      "perf": 100,
+      "vram": 8,
+      "tdp_w": 145,
+      "kind": "desktop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Blackwell (2025)",
+      "tier": "Mainstream",
+      "note": "Baseline 1080p/1440p desktop GPU (reference index = 100). 8GB VRAM limits max textures in newer AAA titles."
+    },
+    "RTX 5050 (Desktop)": {
+      "perf": 76,
+      "vram": 8,
+      "tdp_w": 130,
+      "kind": "desktop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Blackwell (2025)",
+      "tier": "Entry",
+      "note": "Entry Blackwell desktop card for 1080p gaming and esports with DLSS 4."
+    },
+    "RTX A1000 (Workstation)": {
+      "perf": 48,
+      "vram": 8,
+      "tdp_w": 50,
+      "kind": "desktop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Ampere Pro",
+      "tier": "Workstation",
+      "note": "Low-profile 50W ISV-certified CAD/DCC workstation GPU for compact 1L chassis."
+    },
+    "RTX 5090 Laptop": {
+      "perf": 185,
+      "vram": 24,
+      "ref_tgp": 175,
+      "kind": "laptop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Blackwell Mobile (2025)",
+      "tier": "Flagship",
+      "note": "Fastest laptop GPU with 24GB GDDR7; roughly comparable to a Desktop RTX 5070 Ti at full 175W."
+    },
+    "RTX 5080 Laptop": {
+      "perf": 158,
+      "vram": 16,
+      "ref_tgp": 175,
+      "kind": "laptop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Blackwell Mobile (2025)",
+      "tier": "Enthusiast",
+      "note": "16GB GDDR7 mobile powerhouse; roughly matches a Desktop RTX 5070 when given full wattage."
+    },
+    "RTX 5070 Ti Laptop": {
+      "perf": 126,
+      "vram": 12,
+      "ref_tgp": 140,
+      "kind": "laptop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Blackwell Mobile (2025)",
+      "tier": "High-End",
+      "note": "Laptop sweet spot for 1440p gaming: 12GB GDDR7 and ~28% faster than an RTX 5070 Laptop."
+    },
+    "RTX 5070 Laptop": {
+      "perf": 98,
+      "vram": 8,
+      "ref_tgp": 115,
+      "kind": "laptop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Blackwell Mobile (2025)",
+      "tier": "Upper-Mid",
+      "note": "Solid 1440p laptop GPU (~Desktop RTX 5060 class), limited by 8GB VRAM in heavier titles."
+    },
+    "RTX 5060 Laptop": {
+      "perf": 86,
+      "vram": 8,
+      "ref_tgp": 115,
+      "kind": "laptop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Blackwell Mobile (2025)",
+      "tier": "Mainstream",
+      "note": "Strong 1080p/1440p mainstream gaming laptop GPU with DLSS 4."
+    },
+    "RTX 5050 Laptop": {
+      "perf": 70,
+      "vram": 8,
+      "ref_tgp": 100,
+      "kind": "laptop_dgpu",
+      "brand": "NVIDIA",
+      "gen": "Blackwell Mobile (2025)",
+      "tier": "Entry",
+      "note": "Entry Blackwell mobile GPU with 8GB GDDR7; ideal for 1080p esports and budget gaming laptops."
+    },
+    "Apple M5 Ultra (64-core)": {
+      "perf": 172,
+      "vram": 0,
+      "unified": true,
+      "kind": "apple_gpu",
+      "brand": "Apple",
+      "gen": "Apple Silicon (2026)",
+      "tier": "Workstation",
+      "note": "64-core unified GPU sharing 96GB+ memory at 1.2TB/s — extraordinary for local LLMs, 8K ProRes, and 3D."
+    },
+    "Apple M5 Max (32-core)": {
+      "perf": 112,
+      "vram": 0,
+      "unified": true,
+      "kind": "apple_gpu",
+      "brand": "Apple",
+      "gen": "Apple Silicon (2026)",
+      "tier": "Creator Pro",
+      "note": "32-core GPU with high-bandwidth unified memory and dual ProRes media engines."
+    },
+    "Apple M4 Max (32-core)": {
+      "perf": 102,
+      "vram": 0,
+      "unified": true,
+      "kind": "apple_gpu",
+      "brand": "Apple",
+      "gen": "Apple Silicon (2025)",
+      "tier": "Creator Pro",
+      "note": "32-core M4 Max GPU with 410GB/s memory bandwidth — massive value on clearance."
+    },
+    "Apple M5 Pro (16-core)": {
+      "perf": 66,
+      "vram": 0,
+      "unified": true,
+      "kind": "apple_gpu",
+      "brand": "Apple",
+      "gen": "Apple Silicon (2026)",
+      "tier": "Creator Mid",
+      "note": "16-core Pro GPU with hardware ray tracing and fast ProRes video acceleration."
+    },
+    "Apple M4 Pro (16-core)": {
+      "perf": 58,
+      "vram": 0,
+      "unified": true,
+      "kind": "apple_gpu",
+      "brand": "Apple",
+      "gen": "Apple Silicon (2024)",
+      "tier": "Creator Mid",
+      "note": "16-core M4 Pro GPU; smooth 4K video editing and creative workloads."
+    },
+    "Apple M6 (12-core)": {
+      "perf": 46,
+      "vram": 0,
+      "unified": true,
+      "kind": "apple_gpu",
+      "brand": "Apple",
+      "gen": "Apple Silicon (2026)",
+      "tier": "Integrated+",
+      "note": "2nm M6 12-core GPU with neural accelerators; snappy creative & light gaming performance."
+    },
+    "Apple M6 (10-core)": {
+      "perf": 40,
+      "vram": 0,
+      "unified": true,
+      "kind": "apple_gpu",
+      "brand": "Apple",
+      "gen": "Apple Silicon (2026)",
+      "tier": "Integrated",
+      "note": "10-core M6 GPU built into 2026 iMac."
+    },
+    "Apple M5 (10-core)": {
+      "perf": 38,
+      "vram": 0,
+      "unified": true,
+      "kind": "apple_gpu",
+      "brand": "Apple",
+      "gen": "Apple Silicon (2026)",
+      "tier": "Integrated",
+      "note": "10-core M5 GPU in 13\"/15\" MacBook Air; handles 4K editing silently without a fan."
+    },
+    "Apple M5 (8-core)": {
+      "perf": 32,
+      "vram": 0,
+      "unified": true,
+      "kind": "apple_gpu",
+      "brand": "Apple",
+      "gen": "Apple Silicon (2026)",
+      "tier": "Integrated",
+      "note": "Base 8-core M5 GPU; smooth for productivity, photo work, and 4K playback."
+    },
+    "Apple M4 (10-core)": {
+      "perf": 34,
+      "vram": 0,
+      "unified": true,
+      "kind": "apple_gpu",
+      "brand": "Apple",
+      "gen": "Apple Silicon (2024)",
+      "tier": "Integrated",
+      "note": "10-core M4 GPU; terrific everyday desktop efficiency in the Mac mini."
+    },
+    "Apple A18 Pro (5-core)": {
+      "perf": 18,
+      "vram": 0,
+      "unified": true,
+      "kind": "apple_gpu",
+      "brand": "Apple",
+      "gen": "Apple Silicon (2026)",
+      "tier": "Basic",
+      "note": "Ultra-efficient mobile-class GPU inside MacBook Neo for browsing, docs, and media."
+    },
+    "AMD Radeon 780M": {
+      "perf": 30,
+      "vram": 0,
+      "kind": "igpu",
+      "brand": "AMD",
+      "gen": "RDNA 3",
+      "tier": "Integrated",
+      "note": "Capable RDNA 3 integrated graphics; handles esports and light 1080p gaming."
+    },
+    "Intel Arc (Integrated)": {
+      "perf": 28,
+      "vram": 0,
+      "kind": "igpu",
+      "brand": "Intel",
+      "gen": "Xe / Xe2",
+      "tier": "Integrated",
+      "note": "Modern Intel integrated graphics with AV1 hardware encode/decode."
+    },
+    "Qualcomm Adreno X2": {
+      "perf": 28,
+      "vram": 0,
+      "kind": "igpu",
+      "brand": "Qualcomm",
+      "gen": "Snapdragon X2 (2026)",
+      "tier": "Integrated",
+      "note": "Efficient Copilot+ ARM GPU built for multi-day battery life and productivity."
+    },
+    "AMD Radeon 680M": {
+      "perf": 24,
+      "vram": 0,
+      "kind": "igpu",
+      "brand": "AMD",
+      "gen": "RDNA 2",
+      "tier": "Integrated",
+      "note": "Solid mini-PC integrated GPU for 4K media and light 1080p titles."
+    },
+    "Qualcomm Adreno X1": {
+      "perf": 20,
+      "vram": 0,
+      "kind": "igpu",
+      "brand": "Qualcomm",
+      "gen": "Snapdragon X",
+      "tier": "Integrated",
+      "note": "Power-efficient ARM graphics for office, browsing, and streaming."
+    },
+    "AMD Radeon 740M": {
+      "perf": 18,
+      "vram": 0,
+      "kind": "igpu",
+      "brand": "AMD",
+      "gen": "RDNA 3",
+      "tier": "Basic",
+      "note": "4-CU integrated graphics for office desktops and tiny PCs."
+    },
+    "Intel Graphics": {
+      "perf": 15,
+      "vram": 0,
+      "kind": "igpu",
+      "brand": "Intel",
+      "gen": "Arrow Lake / Core",
+      "tier": "Basic",
+      "note": "Standard desktop/office integrated graphics; fine for multi-monitor productivity."
+    },
+    "AMD Radeon 610M": {
+      "perf": 10,
+      "vram": 0,
+      "kind": "igpu",
+      "brand": "AMD",
+      "gen": "RDNA 2 Entry",
+      "tier": "Basic",
+      "note": "Entry integrated graphics for everyday browsing, spreadsheets, and video calls."
+    }
+  },
+  "cpus": {
+    "Apple M5 Ultra (30-core)": { "mt": 3400, "st": 158, "cores": "30C", "brand": "Apple", "family": "Apple Silicon", "platform": "desktop", "year": 2026 },
+    "AMD Ryzen 9 9950X3D":      { "mt": 2450, "st": 144, "cores": "16C/32T", "brand": "AMD", "family": "Ryzen X3D", "platform": "desktop", "year": 2025 },
+    "Intel Core Ultra 9 285K":  { "mt": 2400, "st": 146, "cores": "24C/24T", "brand": "Intel", "family": "Core Ultra", "platform": "desktop", "year": 2025 },
+    "Intel Core Ultra 7 270K Plus": { "mt": 2250, "st": 142, "cores": "24C/24T", "brand": "Intel", "family": "Core Ultra", "platform": "desktop", "year": 2026 },
+    "AMD Ryzen 9 9900X3D":      { "mt": 2050, "st": 142, "cores": "12C/24T", "brand": "AMD", "family": "Ryzen X3D", "platform": "desktop", "year": 2025 },
+    "Intel Core Ultra 7 265KF": { "mt": 2020, "st": 140, "cores": "20C/20T", "brand": "Intel", "family": "Core Ultra", "platform": "desktop", "year": 2025 },
+    "Intel Core Ultra 7 265F":  { "mt": 1880, "st": 137, "cores": "20C/20T", "brand": "Intel", "family": "Core Ultra", "platform": "desktop", "year": 2025 },
+    "Intel Core Ultra 7 265":   { "mt": 1880, "st": 137, "cores": "20C/20T", "brand": "Intel", "family": "Core Ultra", "platform": "desktop", "year": 2025 },
+    "Apple M5 Max (18-core)":   { "mt": 2380, "st": 156, "cores": "18C", "brand": "Apple", "family": "Apple Silicon", "platform": "both", "year": 2026 },
+    "Apple M4 Max (14-core)":   { "mt": 1900, "st": 148, "cores": "14C", "brand": "Apple", "family": "Apple Silicon", "platform": "desktop", "year": 2025 },
+    "Apple M5 Pro (15-core)":   { "mt": 1950, "st": 155, "cores": "15C", "brand": "Apple", "family": "Apple Silicon", "platform": "both", "year": 2026 },
+    "Apple M4 Pro (12-core)":   { "mt": 1520, "st": 146, "cores": "12C", "brand": "Apple", "family": "Apple Silicon", "platform": "desktop", "year": 2024 },
+    "Apple M6 (12-core)":       { "mt": 1580, "st": 168, "cores": "12C", "brand": "Apple", "family": "Apple Silicon", "platform": "both", "year": 2026 },
+    "Apple M6 (10-core)":       { "mt": 1340, "st": 164, "cores": "10C", "brand": "Apple", "family": "Apple Silicon", "platform": "desktop", "year": 2026 },
+    "Apple M5 (10-core)":       { "mt": 1220, "st": 152, "cores": "10C", "brand": "Apple", "family": "Apple Silicon", "platform": "laptop", "year": 2026 },
+    "Apple M4 (10-core)":       { "mt": 1050, "st": 144, "cores": "10C", "brand": "Apple", "family": "Apple Silicon", "platform": "desktop", "year": 2024 },
+    "Apple A18 Pro (6-core)":   { "mt": 680,  "st": 132, "cores": "6C", "brand": "Apple", "family": "Apple Silicon", "platform": "laptop", "year": 2026 },
+    "AMD Ryzen 7 9800X3D":      { "mt": 1480, "st": 140, "cores": "8C/16T", "brand": "AMD", "family": "Ryzen X3D", "platform": "desktop", "year": 2025, "gaming_bonus": 14 },
+    "AMD Ryzen 7 7800X3D":      { "mt": 1220, "st": 124, "cores": "8C/16T", "brand": "AMD", "family": "Ryzen X3D", "platform": "desktop", "year": 2023, "gaming_bonus": 10 },
+    "AMD Ryzen 5 7600X3D":      { "mt": 960,  "st": 120, "cores": "6C/12T", "brand": "AMD", "family": "Ryzen X3D", "platform": "desktop", "year": 2024, "gaming_bonus": 8 },
+    "AMD Ryzen 5 7500X3D":      { "mt": 910,  "st": 116, "cores": "6C/12T", "brand": "AMD", "family": "Ryzen X3D", "platform": "desktop", "year": 2025, "gaming_bonus": 7 },
+    "AMD Ryzen 7 7700X":        { "mt": 1260, "st": 126, "cores": "8C/16T", "brand": "AMD", "family": "Ryzen", "platform": "desktop", "year": 2023 },
+    "AMD Ryzen 7 8700F":        { "mt": 1120, "st": 118, "cores": "8C/16T", "brand": "AMD", "family": "Ryzen", "platform": "desktop", "year": 2024 },
+    "AMD Ryzen 5 8500G":        { "mt": 820,  "st": 112, "cores": "6C/12T", "brand": "AMD", "family": "Ryzen", "platform": "desktop", "year": 2024 },
+    "AMD Ryzen 5 8400F":        { "mt": 840,  "st": 112, "cores": "6C/12T", "brand": "AMD", "family": "Ryzen", "platform": "desktop", "year": 2024 },
+    "Intel Core Ultra 5 225F":  { "mt": 1120, "st": 126, "cores": "10C/10T", "brand": "Intel", "family": "Core Ultra", "platform": "desktop", "year": 2025 },
+    "Intel Core Ultra 5 225":   { "mt": 1120, "st": 126, "cores": "10C/10T", "brand": "Intel", "family": "Core Ultra", "platform": "desktop", "year": 2025 },
+    "Intel Core i5-14400":      { "mt": 980,  "st": 115, "cores": "10C/16T", "brand": "Intel", "family": "Intel Core", "platform": "desktop", "year": 2024 },
+    "Intel Core Ultra 9 290HX Plus": { "mt": 2350, "st": 140, "cores": "24C/24T", "brand": "Intel", "family": "Core Ultra", "platform": "laptop", "year": 2026 },
+    "Intel Core Ultra 9 275HX": { "mt": 2200, "st": 135, "cores": "24C/24T", "brand": "Intel", "family": "Core Ultra", "platform": "both", "year": 2025 },
+    "Intel Core Ultra 9 386H":  { "mt": 1220, "st": 128, "cores": "16C/16T", "brand": "Intel", "family": "Core Ultra", "platform": "laptop", "year": 2026 },
+    "Intel Core Ultra 9 285H":  { "mt": 1180, "st": 128, "cores": "16C/16T", "brand": "Intel", "family": "Core Ultra", "platform": "both", "year": 2025 },
+    "Intel Core Ultra 7 365":   { "mt": 1080, "st": 126, "cores": "12C/12T", "brand": "Intel", "family": "Core Ultra", "platform": "laptop", "year": 2026 },
+    "Intel Core Ultra 7 356H":  { "mt": 1040, "st": 124, "cores": "16C/16T", "brand": "Intel", "family": "Core Ultra", "platform": "laptop", "year": 2026 },
+    "Intel Core Ultra 7 155H":  { "mt": 940,  "st": 112, "cores": "16C/22T", "brand": "Intel", "family": "Core Ultra", "platform": "desktop", "year": 2024 },
+    "Intel Core Ultra 5 322":   { "mt": 760,  "st": 118, "cores": "6C/6T", "brand": "Intel", "family": "Core Ultra", "platform": "desktop", "year": 2026 },
+    "Intel Core Ultra 5 226V":  { "mt": 680,  "st": 116, "cores": "8C/8T", "brand": "Intel", "family": "Core Ultra", "platform": "desktop", "year": 2025 },
+    "Intel Core i7-13620H":     { "mt": 950,  "st": 112, "cores": "10C/16T", "brand": "Intel", "family": "Intel Core", "platform": "both", "year": 2023 },
+    "Intel Core i5-13420H":     { "mt": 760,  "st": 106, "cores": "8C/12T", "brand": "Intel", "family": "Intel Core", "platform": "both", "year": 2023 },
+    "Intel Core i5-12600H":     { "mt": 860,  "st": 104, "cores": "12C/16T", "brand": "Intel", "family": "Intel Core", "platform": "desktop", "year": 2022 },
+    "Intel Core 5 210H":        { "mt": 780,  "st": 108, "cores": "8C/12T", "brand": "Intel", "family": "Intel Core", "platform": "laptop", "year": 2025 },
+    "AMD Ryzen 9 9955HX3D":     { "mt": 2150, "st": 134, "cores": "16C/32T", "brand": "AMD", "family": "Ryzen X3D", "platform": "laptop", "year": 2025, "gaming_bonus": 10 },
+    "AMD Ryzen AI 9 HX 370":    { "mt": 1140, "st": 118, "cores": "12C/24T", "brand": "AMD", "family": "Ryzen", "platform": "laptop", "year": 2025 },
+    "AMD Ryzen 9 270":          { "mt": 1020, "st": 110, "cores": "8C/16T", "brand": "AMD", "family": "Ryzen", "platform": "laptop", "year": 2025 },
+    "AMD Ryzen AI 7 350":       { "mt": 920,  "st": 116, "cores": "8C/16T", "brand": "AMD", "family": "Ryzen", "platform": "laptop", "year": 2025 },
+    "AMD Ryzen 7 260":          { "mt": 950,  "st": 108, "cores": "8C/16T", "brand": "AMD", "family": "Ryzen", "platform": "laptop", "year": 2025 },
+    "AMD Ryzen 7 6800H":        { "mt": 790,  "st": 96,  "cores": "8C/16T", "brand": "AMD", "family": "Ryzen", "platform": "desktop", "year": 2022 },
+    "AMD Ryzen 5 7640HS":       { "mt": 760,  "st": 104, "cores": "6C/12T", "brand": "AMD", "family": "Ryzen", "platform": "desktop", "year": 2023 },
+    "AMD Ryzen 5 220":          { "mt": 700,  "st": 102, "cores": "6C/12T", "brand": "AMD", "family": "Ryzen", "platform": "both", "year": 2025 },
+    "AMD Ryzen 5 40":           { "mt": 480,  "st": 86,  "cores": "4C/8T", "brand": "AMD", "family": "Ryzen", "platform": "desktop", "year": 2025 },
+    "AMD Ryzen 3 5300U":        { "mt": 420,  "st": 80,  "cores": "4C/8T", "brand": "AMD", "family": "Ryzen", "platform": "desktop", "year": 2021 },
+    "Snapdragon X2 Elite":      { "mt": 1350, "st": 134, "cores": "12C", "brand": "Qualcomm", "family": "Snapdragon X", "platform": "laptop", "year": 2026 },
+    "Snapdragon X (8-core)":    { "mt": 740,  "st": 110, "cores": "8C", "brand": "Qualcomm", "family": "Snapdragon X", "platform": "both", "year": 2025 }
+  }
+}

@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RigIndex — Desktop PC &amp; Laptop Finder across 12 US Retailers</title>
+  <meta name="description" content="Compare Gaming Towers, Workstations, Mini PCs, All-in-Ones, Gaming Laptops, MacBooks, and Ultrabooks across Micro Center, Best Buy, Newegg, Target, B&H, Walmart, Amazon, Abt, and OEM Direct — refreshed daily.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f6b75'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='15' fill='%23ffffff'%3ERI%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#picks" class="brand" id="brandLink">
+        <span class="brand-mark" aria-hidden="true">RI</span>
+        <span class="brand-text">
+          <span class="brand-name">RigIndex</span>
+          <span class="brand-sub">Desktop PC &amp; Laptop Spec Index</span>
+        </span>
+      </a>
+
+      <nav class="nav-tabs" aria-label="Primary sections">
+        <button class="nav-tab active" data-view="picks" type="button">Top Picks</button>
+        <button class="nav-tab" data-view="browse" type="button">Browse All <span class="nav-badge" id="navTotalBadge">—</span></button>
+        <button class="nav-tab" data-view="deals" type="button">Deals &amp; Retailers</button>
+        <button class="nav-tab" data-view="compare" type="button">Compare <span class="nav-badge" id="navCompareBadge">0</span></button>
+        <button class="nav-tab" data-view="benchmarks" type="button">Benchmarks</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="freshness-btn" id="freshnessBtn" type="button" title="Data freshness & daily refresh log">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="mono" id="freshnessLabel">Loading…</span>
+        </button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark theme" title="Toggle light / dark theme">
+          <span id="themeIcon" aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- =========================================================
+         VIEW 1: TOP PICKS & QUICK JUMP FINDER
+         ========================================================= -->
+    <section id="view-picks" class="view-panel active" aria-label="Top Picks">
+      <div class="hero-band">
+        <div class="hero-top">
+          <div class="hero-copy">
+            <p class="hero-kicker">Daily-Refreshed Hardware Catalog · Direct Store Links</p>
+            <h1 class="hero-title">Every Desktop PC &amp; Laptop Configuration, Benchmarked on One Scale</h1>
+            <p class="hero-desc">
+              Filter Gaming Towers, Workstations, Mini PCs, All-in-Ones, Gaming Laptops, MacBooks, and Ultrabooks across
+              Micro Center, Best Buy, Newegg, Target, B&amp;H Photo, Walmart, Amazon, Abt, Lenovo, ASUS, Razer, and Framework.
+            </p>
+          </div>
+          <div class="hero-stats" id="heroStats">
+            <div class="stat-cell"><div class="stat-value">—</div><div class="stat-label">Systems</div></div>
+            <div class="stat-cell"><div class="stat-value">—</div><div class="stat-label">Desktop / Laptop</div></div>
+            <div class="stat-cell"><div class="stat-value">—</div><div class="stat-label">Retailers</div></div>
+            <div class="stat-cell"><div class="stat-value">—</div><div class="stat-label">Active Sales</div></div>
+          </div>
+        </div>
+
+        <div class="quick-strip">
+          <div class="quick-row" id="quickCategories">
+            <span class="quick-row-label">By Config</span>
+          </div>
+          <div class="quick-row" id="quickRetailers">
+            <span class="quick-row-label">By Retailer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="preset-bar" id="picksPresetBar">
+        <span class="preset-bar-label">Scoring Focus:</span>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Category Leaders Today</h2>
+          <p class="section-sub">Highest-scoring in-stock pick in each desktop &amp; laptop class, updating live as you switch scoring focus.</p>
+        </div>
+        <button class="btn" id="openBrowseAllBtn" type="button">Filter All Systems &rarr;</button>
+      </div>
+      <div class="cards-grid" id="featuredGrid"></div>
+
+      <div class="section-head" style="margin-top: 32px;">
+        <div>
+          <h2 class="section-title">Biggest Active Discounts</h2>
+          <p class="section-sub">Verified dollar and percentage markdowns across desktops and laptops.</p>
+        </div>
+        <button class="btn btn-sm" id="viewAllSalesBtn" type="button">Browse All Sales &rarr;</button>
+      </div>
+      <div class="cards-grid" id="topSalesGrid"></div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 2: BROWSE ALL (FULL MULTI-FACET FILTERING)
+         ========================================================= -->
+    <section id="view-browse" class="view-panel" aria-label="Browse All Systems">
+      <div class="browse-layout">
+        <aside class="filter-rail" id="filterRail" aria-label="System Filters">
+          <div class="filter-rail-head">
+            <h2 class="filter-rail-title">Filters</h2>
+            <button class="btn btn-sm btn-ghost" id="resetFiltersBtn" type="button">Reset all</button>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-label" for="searchInput">Search Models, CPUs, GPUs, SKUs</label>
+            <input class="input" id="searchInput" type="search" placeholder="e.g. RTX 5070 Ti, 9800X3D, Mac mini, Micro Center…">
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Device Type</span>
+            <div class="segmented" id="deviceTypeSeg">
+              <button class="seg-btn active" data-device="all" type="button">All</button>
+              <button class="seg-btn" data-device="desktop" type="button">Desktops</button>
+              <button class="seg-btn" data-device="laptop" type="button">Laptops</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Configuration Type</span>
+            <div class="check-list" id="categoryFilterList"></div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Retailer / Website</span>
+            <div class="check-list" id="retailerFilterList"></div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Price Range (USD)</span>
+            <div class="price-inputs">
+              <input class="input mono" id="minPriceInput" type="number" min="0" step="50" placeholder="Min $">
+              <input class="input mono" id="maxPriceInput" type="number" min="0" step="50" placeholder="Max $">
+            </div>
+            <div class="price-presets" id="pricePresets">
+              <button class="mini-chip" data-max="1000" type="button">&le;$1,000</button>
+              <button class="mini-chip" data-max="1500" type="button">&le;$1,500</button>
+              <button class="mini-chip" data-max="2500" type="button">&le;$2,500</button>
+              <button class="mini-chip" data-max="3500" type="button">&le;$3,500</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Memory, Storage &amp; VRAM</span>
+            <div class="two-col-select" style="margin-bottom: 8px;">
+              <div>
+                <label class="sr-only" for="minRamSelect">Minimum RAM</label>
+                <select class="select" id="minRamSelect">
+                  <option value="0">Any RAM</option>
+                  <option value="16">16GB+ RAM</option>
+                  <option value="24">24GB+ RAM</option>
+                  <option value="32">32GB+ RAM</option>
+                  <option value="48">48GB+ RAM</option>
+                  <option value="64">64GB+ RAM</option>
+                </select>
+              </div>
+              <div>
+                <label class="sr-only" for="minStorageSelect">Minimum Storage</label>
+                <select class="select" id="minStorageSelect">
+                  <option value="0">Any SSD</option>
+                  <option value="512">512GB+ SSD</option>
+                  <option value="1000">1TB+ SSD</option>
+                  <option value="2000">2TB+ SSD</option>
+                </select>
+              </div>
+            </div>
+            <div class="two-col-select" style="margin-bottom: 8px;">
+              <div>
+                <label class="sr-only" for="minVramSelect">Minimum Dedicated VRAM</label>
+                <select class="select" id="minVramSelect">
+                  <option value="0">Any GPU VRAM</option>
+                  <option value="8">8GB+ dGPU</option>
+                  <option value="12">12GB+ dGPU</option>
+                  <option value="16">16GB+ dGPU</option>
+                  <option value="24">24GB+ dGPU</option>
+                  <option value="32">32GB dGPU</option>
+                </select>
+              </div>
+              <div>
+                <label class="sr-only" for="cpuBrandSelect">CPU Brand</label>
+                <select class="select" id="cpuBrandSelect">
+                  <option value="all">Any CPU</option>
+                  <option value="AMD">AMD Ryzen</option>
+                  <option value="Intel">Intel Core</option>
+                  <option value="Apple">Apple Silicon</option>
+                  <option value="Qualcomm">Snapdragon X</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="sr-only" for="gpuBrandSelect">GPU Brand</label>
+              <select class="select" id="gpuBrandSelect">
+                <option value="all">Any GPU Brand</option>
+                <option value="NVIDIA">NVIDIA GeForce / RTX</option>
+                <option value="AMD">AMD Radeon</option>
+                <option value="Apple">Apple GPU</option>
+                <option value="Intel">Intel Arc / Graphics</option>
+                <option value="Qualcomm">Qualcomm Adreno</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Brand / Manufacturer</span>
+            <div class="check-list" id="brandFilterList"></div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Quick Flags</span>
+            <div class="check-list">
+              <label class="check-item"><span class="check-item-left"><input type="checkbox" id="flagInStock"> In Stock Only</span></label>
+              <label class="check-item"><span class="check-item-left"><input type="checkbox" id="flagOnSale"> On Sale / Discounted</span></label>
+              <label class="check-item"><span class="check-item-left"><input type="checkbox" id="flagDedicatedGpu"> Dedicated GPU Only</span></label>
+              <label class="check-item"><span class="check-item-left"><input type="checkbox" id="flagUpgradeable"> Upgradeable RAM / GPU</span></label>
+              <label class="check-item"><span class="check-item-left"><input type="checkbox" id="flagOled"> OLED Display Only</span></label>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Fit Score Weights</span>
+            <div class="slider-row">
+              <div class="slider-row-head"><span>Gaming</span><span class="mono" id="wGamingVal">30</span></div>
+              <input type="range" id="wGaming" min="0" max="100" step="5" value="30">
+            </div>
+            <div class="slider-row">
+              <div class="slider-row-head"><span>Work / Creator / AI</span><span class="mono" id="wWorkVal">30</span></div>
+              <input type="range" id="wWork" min="0" max="100" step="5" value="30">
+            </div>
+            <div class="slider-row">
+              <div class="slider-row-head"><span>Price Value</span><span class="mono" id="wValueVal">25</span></div>
+              <input type="range" id="wValue" min="0" max="100" step="5" value="25">
+            </div>
+            <div class="slider-row">
+              <div class="slider-row-head"><span>Upgrade / Display Quality</span><span class="mono" id="wFlexVal">15</span></div>
+              <input type="range" id="wFlex" min="0" max="100" step="5" value="15">
+            </div>
+          </div>
+        </aside>
+
+        <div class="results-col">
+          <div class="results-toolbar">
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+              <button class="btn btn-sm mobile-filter-toggle" id="mobileFilterBtn" type="button">Filters</button>
+              <div class="results-count" id="resultsCount">Showing <strong>0</strong> systems</div>
+            </div>
+            <div class="toolbar-controls">
+              <label class="sr-only" for="sortSelect">Sort by</label>
+              <select class="select" id="sortSelect">
+                <option value="fit_desc">Sort: Best Fit Score</option>
+                <option value="price_asc">Sort: Price Low &rarr; High</option>
+                <option value="price_desc">Sort: Price High &rarr; Low</option>
+                <option value="savings_desc">Sort: Biggest $ Savings</option>
+                <option value="savings_pct_desc">Sort: Biggest % Off</option>
+                <option value="gaming_desc">Sort: Gaming Performance</option>
+                <option value="work_desc">Sort: Work / Creator / AI</option>
+                <option value="value_desc">Sort: Best Value Score</option>
+                <option value="gpu_perf_desc">Sort: Raw GPU Benchmark</option>
+                <option value="ram_desc">Sort: Most RAM</option>
+              </select>
+              <div class="segmented" style="grid-template-columns: 1fr 1fr; width: 136px;">
+                <button class="seg-btn active" id="viewCardsBtn" type="button">Cards</button>
+                <button class="seg-btn" id="viewTableBtn" type="button">Table</button>
+              </div>
+              <button class="btn btn-sm" id="copyLinkBtn" type="button" title="Copy URL with active filters">Copy Link</button>
+              <button class="btn btn-sm" id="exportCsvBtn" type="button" title="Export filtered listings and retailer links as CSV">Export CSV</button>
+            </div>
+          </div>
+
+          <div class="active-chips" id="activeChips"></div>
+          <div id="browseResults"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 3: DEALS, PRICE-VS-PERF SCATTER & RETAILER DIRECTORY
+         ========================================================= -->
+    <section id="view-deals" class="view-panel" aria-label="Deals and Retailers">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Tracked Retailers &amp; Direct Storefronts</h2>
+          <p class="section-sub">Click any store to filter its verified desktop and laptop listings, or visit the storefront directly.</p>
+        </div>
+      </div>
+      <div class="retailer-grid" id="retailerDirectory"></div>
+
+      <div class="panel">
+        <div class="section-head" style="margin-bottom: 8px;">
+          <div>
+            <h3 class="section-title" style="font-size: 1.08rem;">Price vs. Combined Performance Frontier</h3>
+            <p class="section-sub">Upper-left points deliver the strongest performance per dollar. Hover to inspect; click any point to open full specs &amp; links.</p>
+          </div>
+          <div class="segmented" id="scatterMetricSeg" style="width: 240px;">
+            <button class="seg-btn active" data-metric="fit" type="button">Fit</button>
+            <button class="seg-btn" data-metric="gaming" type="button">Gaming</button>
+            <button class="seg-btn" data-metric="work" type="button">Work</button>
+          </div>
+        </div>
+        <div class="chart-legend">
+          <span class="legend-item"><span class="legend-dot" style="background: var(--accent);"></span> Desktop PC (circle)</span>
+          <span class="legend-item"><span class="legend-diamond" style="background: var(--amber);"></span> Laptop (diamond)</span>
+        </div>
+        <div class="svg-chart-wrap" id="scatterWrap">
+          <div class="chart-tooltip" id="scatterTooltip"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="section-head">
+          <div>
+            <h3 class="section-title" style="font-size: 1.08rem;">GPU Entry-Price Ladder</h3>
+            <p class="section-sub">Lowest current price to step into each desktop, mobile, and Apple Silicon GPU tier.</p>
+          </div>
+        </div>
+        <div class="ladder-grid" id="gpuLadder"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 4: SIDE-BY-SIDE COMPARE (DESKTOP VS LAPTOP)
+         ========================================================= -->
+    <section id="view-compare" class="view-panel" aria-label="Compare Systems">
+      <div class="compare-toolbar">
+        <div>
+          <h2 class="section-title">Side-by-Side Comparison (Up to 3 Systems)</h2>
+          <p class="section-sub">Compare any mix of Desktop Towers, Mini PCs, Workstations, and Laptops on the same hardware scale.</p>
+        </div>
+        <div class="compare-presets">
+          <button class="btn btn-sm" id="presetDesktopVsLaptop" type="button">RTX 5070 Ti Desktop vs RTX 5080 Laptop</button>
+          <button class="btn btn-sm" id="presetAppleMatchup" type="button">Mac mini M6 vs Mac Studio vs MacBook Air</button>
+          <button class="btn btn-sm btn-ghost" id="clearCompareBtn" type="button">Clear Compare</button>
+        </div>
+      </div>
+      <div id="compareContent"></div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 5: BENCHMARKS & BUYING GUIDE
+         ========================================================= -->
+    <section id="view-benchmarks" class="view-panel" aria-label="Hardware Benchmarks">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Unified Desktop &amp; Laptop Hardware Benchmarks</h2>
+          <p class="section-sub">GPU index sets Desktop RTX 5060 = 100 (Desktop RTX 5090 = 325) so desktop cards and laptop GPUs compare honestly without marketing inflation.</p>
+        </div>
+      </div>
+      <div class="bench-grid">
+        <div class="panel">
+          <h3 class="section-title" style="font-size: 1.05rem; margin-bottom: 12px;">GPU Relative Performance Scale</h3>
+          <div class="chart-legend">
+            <span class="legend-item"><span class="legend-dot" style="background: var(--accent);"></span> Desktop dGPU</span>
+            <span class="legend-item"><span class="legend-dot" style="background: var(--amber);"></span> Laptop dGPU</span>
+            <span class="legend-item"><span class="legend-dot" style="background: var(--green);"></span> Apple Silicon</span>
+            <span class="legend-item"><span class="legend-dot" style="background: var(--ink-faint);"></span> Integrated iGPU</span>
+          </div>
+          <div class="bench-bars" id="gpuBenchBars"></div>
+        </div>
+
+        <div class="panel">
+          <h3 class="section-title" style="font-size: 1.05rem; margin-bottom: 12px;">CPU Multi-Thread Performance (Cinebench Composite)</h3>
+          <div class="chart-legend">
+            <span class="legend-item"><span class="legend-dot" style="background: #1e6fa3;"></span> Desktop CPU</span>
+            <span class="legend-item"><span class="legend-dot" style="background: var(--amber);"></span> Laptop CPU</span>
+            <span class="legend-item"><span class="legend-dot" style="background: var(--accent);"></span> Desktop + Laptop</span>
+            <span class="legend-item"><span class="legend-dot" style="background: var(--green);"></span> Apple Silicon</span>
+          </div>
+          <div class="bench-bars" id="cpuBenchBars"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>RigIndex</strong> · Open-source PC &amp; Laptop listing index hosted on GitHub Pages (<a id="repoFooterLink" href="https://github.com/EviIius/cuddly-guacamole" target="_blank" rel="noopener">EviIius/cuddly-guacamole</a>).
+      </div>
+      <div>
+        All outbound links point directly to official US retailer product pages (no affiliate tracking). Prices refresh daily.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="detailBackdrop" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer">
+      <div class="drawer-head">
+        <div>
+          <div class="card-meta-row" id="drawerPills" style="margin-bottom: 6px;"></div>
+          <h2 id="drawerTitle" style="margin:0;font-family:var(--font-display);font-size:1.2rem;line-height:1.2;"></h2>
+        </div>
+        <button class="icon-btn" id="closeDrawerBtn" type="button" aria-label="Close details">&times;</button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+    </div>
+  </div>
+
+  <!-- Freshness & Daily Automation Modal -->
+  <div class="modal-backdrop" id="freshnessBackdrop" role="dialog" aria-modal="true" aria-labelledby="freshnessModalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h2 id="freshnessModalTitle" style="margin:0;font-family:var(--font-display);font-size:1.15rem;">Data Freshness &amp; Daily Automation</h2>
+        <button class="icon-btn" id="closeFreshnessBtn" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="freshnessModalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
