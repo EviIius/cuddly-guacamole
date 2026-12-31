@@ -112,10 +112,13 @@ jobs:
   publish:
     needs: [scrape]
     if: >
-      always() &&
+      !cancelled() &&
       !(github.event_name == 'workflow_dispatch' && inputs.probe == true) &&
       (needs.scrape.result == 'success' || needs.scrape.result == 'skipped')
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout latest main
         uses: actions/checkout@v4
@@ -145,13 +148,6 @@ jobs:
         with:
           path: site
 
-  deploy:
-    needs: [publish]
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
