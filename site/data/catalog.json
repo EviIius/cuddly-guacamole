@@ -3051,6 +3051,50 @@
           "note": "Save $100 off $699.99 · 14\" OLED"
         }
       ]
+    },
+    {
+      "id": "lenovo-thinkpad-x1-carbon-gen-13",
+      "name": "Lenovo ThinkPad X1 Carbon Gen 13 Aura Edition (14\" 2.8K OLED, 32GB / 1TB)",
+      "brand": "Lenovo",
+      "device_type": "laptop",
+      "category": "creator_business",
+      "form_factor": "14\" Flagship Business Ultrabook",
+      "year": 2026,
+      "badge": "Aura Edition Flagship",
+      "specs": {
+        "cpu_key": "Intel Core Ultra 7 258V",
+        "gpu_key": "Intel Arc (Integrated)",
+        "ram_gb": 32,
+        "ram_type": "LPDDR5X-8533 On-Package",
+        "storage_gb": 1000,
+        "storage_type": "NVMe Gen4 SSD",
+        "display": { "size": 14, "panel": "2.8K OLED 120Hz VRR", "res": "2880x1800", "hz": 120, "nits": 500, "touch": false },
+        "battery_wh": 57,
+        "weight_lb": 2.17,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 7 · 2x Thunderbolt 4 · 47 TOPS NPU",
+        "upgradeable_ram": false,
+        "upgradeable_gpu": false,
+        "ssd_slots": 1
+      },
+      "pros": [
+        "Ultra-light 2.17 lb carbon-fiber chassis with military-grade durability and up to 15-hour battery life",
+        "Gorgeous 14\" 2.8K (2880x1800) 120Hz OLED display (500 nits, Dolby Vision, DisplayHDR True Black 500)",
+        "Intel Lunar Lake Core Ultra 7 258V with 32GB on-package RAM, 47 TOPS NPU, and Intel Arc 140V Xe2 graphics",
+        "$400 holiday discount at Best Buy ($2,099.99 down from $2,499.99)"
+      ],
+      "cons": [
+        "Soldered on-package memory (non-upgradeable)",
+        "Higher price tier than standard corporate workhorses"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "sku": "12760869",
+          "url": "https://www.bestbuy.com/product/lenovo-thinkpad-x1-carbon-gen-13-14-2-8k-120hz-oled-aura-edition-intel-core-ultra-7-258v-32gb-ram-1tb-ssd-copilot-pc-black/J3GWQRFQH2/sku/12760869",
+          "note": "Save $400 (16% off) · 32GB / 1TB · Copilot+ PC"
+        }
+      ]
     }
   ]
 }
