@@ -472,6 +472,7 @@
     "Intel Core Ultra 7 155H":  { "mt": 940,  "st": 112, "cores": "16C/22T", "brand": "Intel", "family": "Core Ultra", "platform": "desktop", "year": 2024 },
     "Intel Core Ultra 5 322":   { "mt": 760,  "st": 118, "cores": "6C/6T", "brand": "Intel", "family": "Core Ultra", "platform": "desktop", "year": 2026 },
     "Intel Core Ultra 5 226V":  { "mt": 680,  "st": 116, "cores": "8C/8T", "brand": "Intel", "family": "Core Ultra", "platform": "desktop", "year": 2025 },
+    "Intel Core Ultra 7 258V":  { "mt": 820,  "st": 122, "cores": "8C/8T", "brand": "Intel", "family": "Core Ultra", "platform": "laptop", "year": 2025 },
     "Intel Core i7-13620H":     { "mt": 950,  "st": 112, "cores": "10C/16T", "brand": "Intel", "family": "Intel Core", "platform": "both", "year": 2023 },
     "Intel Core i5-13420H":     { "mt": 760,  "st": 106, "cores": "8C/12T", "brand": "Intel", "family": "Intel Core", "platform": "both", "year": 2023 },
     "Intel Core i5-12600H":     { "mt": 860,  "st": 104, "cores": "12C/16T", "brand": "Intel", "family": "Intel Core", "platform": "desktop", "year": 2022 },
