@@ -432,6 +432,15 @@
       "gen": "RDNA 2 Entry",
       "tier": "Basic",
       "note": "Entry integrated graphics for everyday browsing, spreadsheets, and video calls."
+    },
+    "AMD Radeon Graphics (Ryzen 7000)": {
+      "perf": 10,
+      "vram": 0,
+      "kind": "igpu",
+      "brand": "AMD",
+      "gen": "RDNA 2",
+      "tier": "Basic",
+      "note": "2-CU RDNA 2 integrated graphics for AM5 desktop processors; ideal for multi-monitor office productivity and 4K display."
     }
   },
   "cpus": {
