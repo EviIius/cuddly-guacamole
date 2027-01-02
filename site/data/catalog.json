@@ -3095,6 +3095,46 @@
           "note": "Save $400 (16% off) · 32GB / 1TB · Copilot+ PC"
         }
       ]
+    },
+    {
+      "id": "powerspec-b737-7700x",
+      "name": "PowerSpec B737 Desktop Computer (Ryzen 7 7700X, 32GB / 1TB)",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "office_tower",
+      "form_factor": "Mid Tower",
+      "year": 2025,
+      "badge": "8-Core Office Tower",
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 7700X",
+        "gpu_key": "AMD Radeon Graphics (Ryzen 7000)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 1000,
+        "storage_type": "NVMe SSD",
+        "cooling": "AMD Wraith Prism Air Cooler",
+        "psu_w": 650,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 6 · GbE",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "pros": [
+        "$899.99 for an 8-core/16-thread Ryzen 7 7700X AM5 desktop with 32GB fast DDR5-6000 RAM and Windows 11 Pro",
+        "Gigabyte B650M AM5 motherboard and Wraith Prism cooler ready for discrete GPU and storage expansion"
+      ],
+      "cons": [
+        "Integrated AMD Radeon graphics suited for multi-monitor office productivity rather than high-end gaming"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "798512",
+          "url": "https://www.microcenter.com/product/689945/powerspec-b737-desktop-computer",
+          "note": "In-store / online pickup at Micro Center"
+        }
+      ]
     }
   ]
 }

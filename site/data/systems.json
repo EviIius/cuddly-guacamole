@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T11:28:15Z",
+  "generated_at": "2027-01-02T14:08:11Z",
   "snapshot_date": "2027-01-02",
-  "run_mode": "live",
+  "run_mode": "offline",
   "summary": {
-    "total_systems": 76,
-    "desktops": 50,
+    "total_systems": 77,
+    "desktops": 51,
     "laptops": 26,
-    "total_offers": 85,
+    "total_offers": 86,
     "in_stock_systems": 74,
-    "on_sale_systems": 44,
-    "live_verified_offers": 38,
-    "search_indexed_offers": 47,
+    "on_sale_systems": 45,
+    "live_verified_offers": 35,
+    "search_indexed_offers": 51,
     "retailers_count": 12,
     "min_price": 329.0,
     "max_price": 5499.99,
@@ -20,7 +20,7 @@
       "workstation": 5,
       "mini_pc": 12,
       "all_in_one": 5,
-      "office_tower": 4,
+      "office_tower": 5,
       "gaming_laptop": 13,
       "macbook": 7,
       "creator_business": 3,
@@ -37,11 +37,11 @@
       "color": "#0055a5",
       "note": "Best in-store PowerSpec & Mac mini deals; many offers require in-store pickup.",
       "access_tier": "cloud-gated",
-      "total_offers": 17,
-      "priced_offers": 17,
-      "in_stock_offers": 17,
+      "total_offers": 18,
+      "priced_offers": 18,
+      "in_stock_offers": 18,
       "verified_live": 0,
-      "search_indexed": 17,
+      "search_indexed": 18,
       "blocked_last_run": 0,
       "last_live_ok": null,
       "last_error": null
@@ -165,11 +165,11 @@
       "access_tier": "direct-html",
       "total_offers": 30,
       "priced_offers": 30,
-      "in_stock_offers": 30,
-      "verified_live": 30,
-      "search_indexed": 0,
+      "in_stock_offers": 29,
+      "verified_live": 28,
+      "search_indexed": 2,
       "blocked_last_run": 0,
-      "last_live_ok": "2027-01-02T11:28:15Z",
+      "last_live_ok": "2026-12-31T17:18:00Z",
       "last_error": null
     },
     "lenovo": {
@@ -186,9 +186,9 @@
       "in_stock_offers": 5,
       "verified_live": 6,
       "search_indexed": 0,
-      "blocked_last_run": 6,
+      "blocked_last_run": 0,
       "last_live_ok": "2026-12-31T17:19:00Z",
-      "last_error": "HTTP 403"
+      "last_error": null
     },
     "asus": {
       "id": "asus",
@@ -202,10 +202,10 @@
       "total_offers": 1,
       "priced_offers": 1,
       "in_stock_offers": 1,
-      "verified_live": 1,
-      "search_indexed": 0,
+      "verified_live": 0,
+      "search_indexed": 1,
       "blocked_last_run": 0,
-      "last_live_ok": "2027-01-02T11:28:01Z",
+      "last_live_ok": null,
       "last_error": null
     },
     "razer": {
@@ -224,7 +224,7 @@
       "search_indexed": 1,
       "blocked_last_run": 0,
       "last_live_ok": null,
-      "last_error": "price-not-found"
+      "last_error": null
     },
     "framework": {
       "id": "framework",
@@ -240,9 +240,9 @@
       "in_stock_offers": 1,
       "verified_live": 0,
       "search_indexed": 1,
-      "blocked_last_run": 1,
+      "blocked_last_run": 0,
       "last_live_ok": null,
-      "last_error": "HTTP 403"
+      "last_error": null
     }
   },
   "daily_log": [
@@ -270,14 +270,14 @@
     },
     {
       "date": "2027-01-02",
-      "timestamp": "2027-01-02T11:28:15Z",
-      "mode": "live",
-      "total_systems": 76,
-      "total_offers": 85,
-      "offers_updated": 31,
-      "offers_retained": 54,
-      "live_ok": 31,
-      "blocked": 7
+      "timestamp": "2027-01-02T14:08:11Z",
+      "mode": "offline",
+      "total_systems": 77,
+      "total_offers": 86,
+      "offers_updated": 86,
+      "offers_retained": 0,
+      "live_ok": 0,
+      "blocked": 0
     }
   ],
   "systems": [
@@ -342,8 +342,8 @@
           "regular_price": 4499.99,
           "in_stock": true,
           "verification_method": "search-index",
-          "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "checked_at": "2027-01-02T14:00:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -439,8 +439,8 @@
           "regular_price": 3799.99,
           "in_stock": true,
           "verification_method": "search-index",
-          "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "checked_at": "2027-01-02T14:00:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -536,8 +536,8 @@
           "in_stock": true,
           "verification_method": "browser-live",
           "checked_at": "2026-12-31T17:19:00Z",
-          "fetch_status": "retained-blocked",
-          "last_error": "HTTP 403"
+          "fetch_status": "observation",
+          "last_error": null
         }
       ],
       "best_price": 3899.99,
@@ -633,7 +633,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -729,7 +729,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -824,7 +824,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -921,7 +921,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:14:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -1016,9 +1016,9 @@
           "price": 3299.99,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:27Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:15:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -1026,7 +1026,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/ASUS-ROG-G700-Gaming-Desktop-AMD-Ryzen-7-9800X3D-32GB-RAM-1TB-SSD-NVIDIA-GeForce-RTX-5070TI-PRIME-16GB-in-Black-GM700TZPS776TI/p/249469.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -1114,8 +1114,8 @@
           "in_stock": true,
           "verification_method": "browser-live",
           "checked_at": "2026-12-31T17:19:00Z",
-          "fetch_status": "retained-blocked",
-          "last_error": "HTTP 403"
+          "fetch_status": "observation",
+          "last_error": null
         }
       ],
       "best_price": 3619.99,
@@ -1209,8 +1209,8 @@
           "in_stock": false,
           "verification_method": "browser-live",
           "checked_at": "2026-12-31T17:19:00Z",
-          "fetch_status": "retained-blocked",
-          "last_error": "HTTP 403"
+          "fetch_status": "observation",
+          "last_error": null
         }
       ],
       "best_price": 3299.99,
@@ -1305,7 +1305,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:12:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -1401,7 +1401,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -1496,7 +1496,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -1592,7 +1592,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -1687,7 +1687,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:12:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -1780,9 +1780,9 @@
           "price": 2199.99,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:30Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:15:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -1790,7 +1790,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/ASUS-TUF-Gaming-TM700-Gaming-Desktop-AMD-Ryzen-7-8700F-16GB-RAM-1TB-NVMe-SSD-NVIDIA-GeForce-RTX-5070-PRIME-12GB-in-Solar-Eclipse-Gray-TM700TZNH776/p/248735.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -1878,7 +1878,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -1974,7 +1974,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -2067,9 +2067,9 @@
           "price": 1699.0,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:31Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:15:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -2077,7 +2077,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/MSI-Codex-Z2-Gaming-Desktop-Computer-AMD-Ryzen-7-8700F-16GB-RAM-2TB-SSD-NVIDIA-GeForce-RTX-5060-CODZ2A8NVL484/p/254183.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -2164,7 +2164,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:12:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -2259,7 +2259,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:12:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -2354,7 +2354,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:12:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -2449,7 +2449,7 @@
           "in_stock": false,
           "verification_method": "browser-live",
           "checked_at": "2026-12-31T17:15:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -2542,9 +2542,9 @@
           "price": 1099.99,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:33Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:15:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -2552,7 +2552,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/ASUS-TUF-T500-Gaming-Desktop-Intel-Core-i5-13420H-16GB-RAM-512GB-SSD-NVIDIA-GeForce-RTX-5050-8GB-in-Black-T500MVDB553/p/248140.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -2636,10 +2636,10 @@
           "note": "Authorized Apple Dealer \u00b7 Pre-Order",
           "price": 5499.0,
           "regular_price": null,
-          "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:34Z",
-          "fetch_status": "live",
+          "in_stock": false,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -2647,8 +2647,8 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/Apple-Mac-Studio-Desktop-Apple-M5-Ultra-96GB-Unified-Memory-1TB-SSD-in-Silver-MHL74LLA/p/248217.html",
-      "best_verification": "retailer-html",
-      "in_stock": true,
+      "best_verification": "browser-live",
+      "in_stock": false,
       "on_sale": false,
       "savings_usd": 0.0,
       "savings_pct": 0.0,
@@ -2729,20 +2729,20 @@
           "sku": "MHL64LL/A",
           "url": "https://www.abt.com/Apple-Mac-Studio-Desktop-M5-Max-36GB-Unified-Memory-512GB-SSD-in-Silver-MHL64LLA/p/248218.html",
           "note": "In stock \u00b7 Free shipping",
-          "price": 2374.0,
+          "price": 2499.0,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:36Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
-      "best_price": 2374.0,
+      "best_price": 2499.0,
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/Apple-Mac-Studio-Desktop-M5-Max-36GB-Unified-Memory-512GB-SSD-in-Silver-MHL64LLA/p/248218.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -2761,12 +2761,12 @@
         ],
         [
           "2027-01-02",
-          2374.0
+          2499.0
         ]
       ],
-      "price_min_30d": 2374.0,
+      "price_min_30d": 2499.0,
       "price_max_30d": 2499.0,
-      "price_delta_1d": -125.0
+      "price_delta_1d": 0.0
     },
     {
       "id": "mac-studio-m4max-36-512",
@@ -2828,8 +2828,8 @@
           "regular_price": 2499.0,
           "in_stock": true,
           "verification_method": "search-index",
-          "checked_at": "2026-12-31T17:12:00Z",
-          "fetch_status": "retained",
+          "checked_at": "2027-01-02T14:00:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -2924,8 +2924,8 @@
           "in_stock": true,
           "verification_method": "browser-live",
           "checked_at": "2026-12-31T17:19:00Z",
-          "fetch_status": "retained-blocked",
-          "last_error": "HTTP 403"
+          "fetch_status": "observation",
+          "last_error": null
         }
       ],
       "best_price": 2399.0,
@@ -3017,8 +3017,8 @@
           "regular_price": 1699.99,
           "in_stock": true,
           "verification_method": "search-index",
-          "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "checked_at": "2027-01-02T14:00:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -3113,7 +3113,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         },
         {
@@ -3124,9 +3124,9 @@
           "price": 854.0,
           "regular_price": 899.0,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:37Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -3220,9 +3220,9 @@
           "price": 1044.0,
           "regular_price": 1099.0,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:39Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:15:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -3230,7 +3230,7 @@
       "best_regular_price": 1099.0,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/Apple-Mac-mini-Desktop-M6-16GB-Unified-Memory-512GB-SSD-in-Silver-MHQL4LLA/p/248220.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": true,
       "savings_usd": 55.0,
@@ -3312,24 +3312,24 @@
           "sku": "MHQM4LL/A",
           "url": "https://www.abt.com/Apple-Mac-mini-Desktop-M6-Chip-24GB-Unified-Memory-512GB-SSD-in-Silver-MHQM4LLA/p/248221.html",
           "note": "Save $65 vs $1,299 MSRP",
-          "price": 1249.0,
+          "price": 1234.0,
           "regular_price": 1299.0,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:40Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
-      "best_price": 1249.0,
+      "best_price": 1234.0,
       "best_regular_price": 1299.0,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/Apple-Mac-mini-Desktop-M6-Chip-24GB-Unified-Memory-512GB-SSD-in-Silver-MHQM4LLA/p/248221.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": true,
-      "savings_usd": 50.0,
-      "savings_pct": 3.8,
+      "savings_usd": 65.0,
+      "savings_pct": 5.0,
       "retailer_list": [
         "abt"
       ],
@@ -3344,12 +3344,12 @@
         ],
         [
           "2027-01-02",
-          1249.0
+          1234.0
         ]
       ],
       "price_min_30d": 1234.0,
-      "price_max_30d": 1249.0,
-      "price_delta_1d": 15.0
+      "price_max_30d": 1234.0,
+      "price_delta_1d": 0.0
     },
     {
       "id": "mac-mini-m5pro-24-512",
@@ -3410,9 +3410,9 @@
           "price": 1614.0,
           "regular_price": 1699.0,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:42Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -3420,7 +3420,7 @@
       "best_regular_price": 1699.0,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/Apple-Mac-mini-Desktop-M5-Pro-24GB-Unified-Memory-512GB-SSD-in-Silver-MHQN4LLA/p/248222.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": true,
       "savings_usd": 85.0,
@@ -3506,8 +3506,8 @@
           "regular_price": 2199.0,
           "in_stock": true,
           "verification_method": "search-index",
-          "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "checked_at": "2027-01-02T14:00:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -3602,7 +3602,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -3694,9 +3694,9 @@
           "price": 1479.0,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:43Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -3704,7 +3704,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/MSI-Cubi-NUC-AI-Mini-Desktop-Intel-Core-Ultra-7-155H-32GB-RAM-1TB-SSD-in-Black-CUBINUCAI010/p/244817.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -3788,9 +3788,9 @@
           "price": 999.0,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:45Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -3798,7 +3798,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/Lenovo-IdeaCentre-Mini-x-Desktop-Qualcomm-Snapdragon-X-X1-26-100-32GB-RAM-512GB-SSD-in-Luna-Gray-91B6001PUT/p/244385.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -3884,8 +3884,8 @@
           "in_stock": true,
           "verification_method": "browser-live",
           "checked_at": "2026-12-31T17:19:00Z",
-          "fetch_status": "retained-blocked",
-          "last_error": "HTTP 403"
+          "fetch_status": "observation",
+          "last_error": null
         }
       ],
       "best_price": 709.0,
@@ -3978,7 +3978,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:21:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -4072,7 +4072,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:21:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -4166,7 +4166,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:21:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -4265,9 +4265,9 @@
           "price": 1499.0,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:46Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -4275,7 +4275,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/Apple-24-Inch-iMac-M6-10-Core-16GB-RAM-256GB-SSD-10-Core-GPU-Retina-4.5K-Desktop-Computer-in-Silver-MH064LLA/p/252921.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -4365,9 +4365,9 @@
           "price": 1479.99,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:48Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -4375,7 +4375,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/HP-OmniStudio-27-Inch-All-In-One-Desktop-Computer-Intel-Core-Ultra-5-322-16GB-RAM-1TB-SSD-in-Cotton-White-27CY0650/p/243907.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -4467,7 +4467,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -4565,9 +4565,9 @@
           "price": 1199.99,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:49Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -4575,7 +4575,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/Lenovo-IdeaCentre-All-in-One-Desktop-27-Inch-Intel-Core-i7-13620H-16GB-RAM-512GB-SSD-Intel-UHD-Graphics-in-Luna-Gray-F0HM000RUS/p/207945.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -4667,7 +4667,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -4761,7 +4761,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:14:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -4853,9 +4853,9 @@
           "price": 1199.99,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:51Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -4863,7 +4863,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/HP-OmniDesk-AI-Desktop-Computer-Intel-Core-Ultra-5-225-16GB-RAM-512GB-SSD-in-Dark-Wood-M030010/p/229692.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -4947,9 +4947,9 @@
           "price": 929.99,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:52Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:15:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -4957,7 +4957,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/HP-OmniDesk-Desktop-AMD-Ryzen-5-8500G-8GB-RAM-512GB-SSD-in-Gray-Wood-M020310/p/221747.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -5042,8 +5042,8 @@
           "regular_price": 799.99,
           "in_stock": true,
           "verification_method": "search-index",
-          "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "checked_at": "2027-01-02T14:00:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -5147,7 +5147,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         },
         {
@@ -5160,7 +5160,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -5265,7 +5265,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         },
         {
@@ -5278,8 +5278,8 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained-error",
-          "last_error": "price-not-found"
+          "fetch_status": "observation",
+          "last_error": null
         }
       ],
       "best_price": 3699.99,
@@ -5381,9 +5381,9 @@
           "price": 3149.0,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:57Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -5391,7 +5391,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/MSI-Stealth-A16-AI-16-Inch-QHD-OLED-Gaming-Laptop-in-Core-Black-STEALTHA16A3076/p/248734.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -5486,9 +5486,9 @@
           "price": 3299.99,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:27:58Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -5496,7 +5496,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/ASUS-ROG-Strix-G16-G614-Gaming-Laptop-16-Inch-AMD-Ryzen-9-9955HX3D-32GB-RAM-1TB-SSD-NVIDIA-GeForce-RTX-5070-Ti-12GB-in-Eclipse-Gray-G614FRDB96/p/248792.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -5592,7 +5592,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:12:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -5696,7 +5696,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -5800,8 +5800,8 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained-blocked",
-          "last_error": "HTTP 403"
+          "fetch_status": "observation",
+          "last_error": null
         }
       ],
       "best_price": 2757.0,
@@ -5904,7 +5904,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -6008,7 +6008,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:14:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -6110,9 +6110,9 @@
           "price": 1799.99,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:28:00Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:15:00Z",
+          "fetch_status": "observation",
           "last_error": null
         },
         {
@@ -6123,9 +6123,9 @@
           "price": 1799.99,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:28:01Z",
-          "fetch_status": "live",
+          "verification_method": "search-index",
+          "checked_at": "2026-12-31T17:13:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -6133,7 +6133,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/ASUS-TUF-Gaming-A16-Laptop-16-Inch-AMD-Ryzen-7-260-16GB-RAM-512GB-SSD-NVIDIA-GeForce-RTX-5060-in-Black-FA608UMINB73/p/248139.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -6230,7 +6230,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:13:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -6332,9 +6332,9 @@
           "price": 1299.99,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:28:01Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:15:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -6342,7 +6342,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/Lenovo-LOQ-15AHP10-Gaming-Laptop-15.6-Inch-AMD-Ryzen-5-220-16GB-RAM-512GB-SSD-NVIDIA-GeForce-RTX-5050-8GB-in-Luna-Grey-83JG000JUS/p/249177.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -6436,9 +6436,9 @@
           "price": 1199.0,
           "regular_price": null,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:28:03Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:15:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -6446,7 +6446,7 @@
       "best_regular_price": null,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/MSI-Cyborg-15-B2RW-Gaming-Laptop-15.6-Inch-FHD-Intel-Core-5-210H-16GB-RAM-1TB-SSD-NVIDIA-GeForce-RTX-5050-8GB-in-Translucent-Black-CYBORG15B2258/p/253128.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": false,
       "savings_usd": 0.0,
@@ -6541,7 +6541,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:12:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         },
         {
@@ -6552,9 +6552,9 @@
           "price": 4179.0,
           "regular_price": 4199.0,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:28:05Z",
-          "fetch_status": "live",
+          "verification_method": "search-index",
+          "checked_at": "2026-12-31T17:12:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -6656,9 +6656,9 @@
           "price": 2374.0,
           "regular_price": 2499.0,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:28:06Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -6666,7 +6666,7 @@
       "best_regular_price": 2499.0,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/Apple-MacBook-Pro-Laptop-14.2-Inch-M5-Pro-Chip-15-Core-CPU-16-Core-GPU-24GB-RAM-1TB-SSD-in-Space-Black-MGDR4LLA/p/240250.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": true,
       "savings_usd": 125.0,
@@ -6761,7 +6761,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:12:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         },
         {
@@ -6772,9 +6772,9 @@
           "price": 1899.0,
           "regular_price": 1999.0,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:28:07Z",
-          "fetch_status": "live",
+          "verification_method": "search-index",
+          "checked_at": "2026-12-31T17:12:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -6878,7 +6878,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:12:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         },
         {
@@ -6891,7 +6891,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:12:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -6994,8 +6994,8 @@
           "regular_price": 1499.0,
           "in_stock": true,
           "verification_method": "search-index",
-          "checked_at": "2027-01-01T14:00:00Z",
-          "fetch_status": "retained",
+          "checked_at": "2027-01-02T14:00:00Z",
+          "fetch_status": "observation",
           "last_error": null
         },
         {
@@ -7006,9 +7006,9 @@
           "price": 1424.0,
           "regular_price": 1499.0,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:28:09Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:15:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -7111,8 +7111,8 @@
           "regular_price": 1299.0,
           "in_stock": true,
           "verification_method": "search-index",
-          "checked_at": "2027-01-01T14:00:00Z",
-          "fetch_status": "retained",
+          "checked_at": "2027-01-02T14:00:00Z",
+          "fetch_status": "observation",
           "last_error": null
         },
         {
@@ -7123,9 +7123,9 @@
           "price": 1234.0,
           "regular_price": 1299.0,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:28:10Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -7229,7 +7229,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:14:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -7331,8 +7331,8 @@
           "in_stock": true,
           "verification_method": "browser-live",
           "checked_at": "2026-12-31T17:19:00Z",
-          "fetch_status": "retained-blocked",
-          "last_error": "HTTP 403"
+          "fetch_status": "observation",
+          "last_error": null
         }
       ],
       "best_price": 2449.0,
@@ -7431,9 +7431,9 @@
           "price": 1899.99,
           "regular_price": 1949.99,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:28:12Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:18:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -7441,7 +7441,7 @@
       "best_regular_price": 1949.99,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/HP-OmniBook-X-Laptop-14-Inch-Intel-Core-Ultra-7-356H-24GB-RAM-1TB-SSD-in-Atmospheric-Blue-14KA0998NR/p/243397.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": true,
       "savings_usd": 50.0,
@@ -7533,9 +7533,9 @@
           "price": 1299.0,
           "regular_price": 1499.0,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:28:13Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:15:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -7543,7 +7543,7 @@
       "best_regular_price": 1499.0,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/HP-EliteBook-6-G1a-Laptop-14-Inch-WUXGA-AMD-Ryzen-AI-7-350-32GB-RAM-512GB-SSD-BY2K9UTABA/p/253731.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": true,
       "savings_usd": 200.0,
@@ -7637,7 +7637,7 @@
           "in_stock": true,
           "verification_method": "search-index",
           "checked_at": "2026-12-31T17:14:00Z",
-          "fetch_status": "retained",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -7737,9 +7737,9 @@
           "price": 599.99,
           "regular_price": 699.99,
           "in_stock": true,
-          "verification_method": "retailer-html",
-          "checked_at": "2027-01-02T11:28:15Z",
-          "fetch_status": "live",
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-31T17:15:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -7747,7 +7747,7 @@
       "best_regular_price": 699.99,
       "best_retailer": "abt",
       "best_url": "https://www.abt.com/HP-OmniBook-3-14-Inch-OLED-Laptop-Snapdragon-X-16GB-RAM-256GB-SSD-Windows-11-Home-in-Nouvelle-Silver-14HZ0288NR/p/253613.html",
-      "best_verification": "retailer-html",
+      "best_verification": "browser-live",
       "in_stock": true,
       "on_sale": true,
       "savings_usd": 100.0,
@@ -7843,8 +7843,8 @@
           "regular_price": 2499.99,
           "in_stock": true,
           "verification_method": "search-index",
-          "checked_at": "2027-01-01T14:00:00Z",
-          "fetch_status": "retained",
+          "checked_at": "2027-01-02T14:00:00Z",
+          "fetch_status": "observation",
           "last_error": null
         }
       ],
@@ -7872,6 +7872,92 @@
       ],
       "price_min_30d": 2099.99,
       "price_max_30d": 2099.99,
+      "price_delta_1d": 0.0
+    },
+    {
+      "id": "powerspec-b737-7700x",
+      "name": "PowerSpec B737 Desktop Computer (Ryzen 7 7700X, 32GB / 1TB)",
+      "brand": "PowerSpec",
+      "device_type": "desktop",
+      "category": "office_tower",
+      "form_factor": "Mid Tower",
+      "year": 2025,
+      "badge": "8-Core Office Tower",
+      "specs": {
+        "cpu_key": "AMD Ryzen 7 7700X",
+        "gpu_key": "AMD Radeon Graphics (Ryzen 7000)",
+        "ram_gb": 32,
+        "ram_type": "DDR5-6000",
+        "storage_gb": 1000,
+        "storage_type": "NVMe SSD",
+        "cooling": "AMD Wraith Prism Air Cooler",
+        "psu_w": 650,
+        "os": "Windows 11 Pro",
+        "wifi": "Wi-Fi 6 \u00b7 GbE",
+        "upgradeable_ram": true,
+        "upgradeable_gpu": true,
+        "ssd_slots": 2
+      },
+      "cpu": {
+        "mt": 1260,
+        "st": 126,
+        "cores": "8C/16T",
+        "brand": "AMD",
+        "family": "Ryzen",
+        "platform": "desktop",
+        "year": 2023
+      },
+      "gpu": {
+        "perf": 10,
+        "vram": 0,
+        "kind": "igpu",
+        "brand": "AMD",
+        "gen": "RDNA 2",
+        "tier": "Basic",
+        "note": "2-CU RDNA 2 integrated graphics for AM5 desktop processors; ideal for multi-monitor office productivity and 4K display."
+      },
+      "pros": [
+        "$899.99 for an 8-core/16-thread Ryzen 7 7700X AM5 desktop with 32GB fast DDR5-6000 RAM and Windows 11 Pro",
+        "Gigabyte B650M AM5 motherboard and Wraith Prism cooler ready for discrete GPU and storage expansion"
+      ],
+      "cons": [
+        "Integrated AMD Radeon graphics suited for multi-monitor office productivity rather than high-end gaming"
+      ],
+      "offers": [
+        {
+          "retailer": "microcenter",
+          "sku": "798512",
+          "url": "https://www.microcenter.com/product/689945/powerspec-b737-desktop-computer",
+          "note": "In-store / online pickup at Micro Center",
+          "price": 899.99,
+          "regular_price": 949.99,
+          "in_stock": true,
+          "verification_method": "search-index",
+          "checked_at": "2027-01-02T14:00:00Z",
+          "fetch_status": "observation",
+          "last_error": null
+        }
+      ],
+      "best_price": 899.99,
+      "best_regular_price": 949.99,
+      "best_retailer": "microcenter",
+      "best_url": "https://www.microcenter.com/product/689945/powerspec-b737-desktop-computer",
+      "best_verification": "search-index",
+      "in_stock": true,
+      "on_sale": true,
+      "savings_usd": 50.0,
+      "savings_pct": 5.3,
+      "retailer_list": [
+        "microcenter"
+      ],
+      "history": [
+        [
+          "2027-01-02",
+          899.99
+        ]
+      ],
+      "price_min_30d": 899.99,
+      "price_max_30d": 899.99,
       "price_delta_1d": 0.0
     }
   ]
